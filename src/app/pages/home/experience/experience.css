@@ -1,19 +1,19 @@
-/* Experience soft entrance */
+/* Experience journey entrance */
 .experience-entry {
   opacity: 0;
-  transform: translateY(24px);
-  animation: experienceReveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  transform: translateY(18px);
+  animation: experienceReveal 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
-/* Gentle vertical ambient shimmer */
+/* Soft vertical progress shimmer along the spine */
 .experience-beam {
-  animation: timelineBeam 6.5s ease-in-out infinite;
+  animation: timelineBeam 5.5s ease-in-out infinite;
 }
 
 @keyframes experienceReveal {
   from {
     opacity: 0;
-    transform: translateY(24px);
+    transform: translateY(18px);
   }
   to {
     opacity: 1;
@@ -23,14 +23,14 @@
 
 @keyframes timelineBeam {
   0% {
-    transform: translateY(-120px);
+    transform: translateY(-100%);
     opacity: 0;
   }
   20%, 80% {
-    opacity: 1;
+    opacity: 0.9;
   }
   100% {
-    transform: translateY(680px);
+    transform: translateY(520%);
     opacity: 0;
   }
 }

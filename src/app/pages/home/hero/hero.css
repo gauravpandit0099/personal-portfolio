@@ -1,20 +1,20 @@
-/* Hero soft entrance and calm ambient motion */
+/* Hero soft entrance and dead-centered ambient float */
 .hero-content {
-  animation: heroReveal 0.9s cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation: heroReveal 0.85s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
 .hero-visual {
-  animation: visualReveal 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.12s both;
+  animation: visualReveal 1s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both;
 }
 
 .hero-card {
-  animation: cardFloat 7s ease-in-out infinite;
+  animation: cardFloat 6.5s ease-in-out infinite;
 }
 
 @keyframes heroReveal {
   from {
     opacity: 0;
-    transform: translateY(24px);
+    transform: translateY(20px);
   }
   to {
     opacity: 1;
@@ -25,7 +25,7 @@
 @keyframes visualReveal {
   from {
     opacity: 0;
-    transform: scale(0.94) translateY(14px);
+    transform: scale(0.95) translateY(12px);
   }
   to {
     opacity: 1;
@@ -33,22 +33,23 @@
   }
 }
 
+/* Pure vertical drift — never double-translates the centered card */
 @keyframes cardFloat {
   0%, 100% {
-    transform: translate(-50%, -50%) rotate(-1.5deg);
+    transform: translateY(0) rotate(-1deg);
   }
   50% {
-    transform: translate(-50%, calc(-50% - 8px)) rotate(0.5deg);
+    transform: translateY(-8px) rotate(0.6deg);
   }
 }
 
 @media (max-width: 639px) {
   @keyframes cardFloat {
     0%, 100% {
-      transform: translate(-50%, -50%) rotate(-1deg);
+      transform: translateY(0) rotate(-0.6deg);
     }
     50% {
-      transform: translate(-50%, calc(-50% - 4px)) rotate(0deg);
+      transform: translateY(-4px) rotate(0.4deg);
     }
   }
 }

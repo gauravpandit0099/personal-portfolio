@@ -1,4 +1,4 @@
-import { Component, OnDestroy, OnInit } from '@angular/core';
+import { Component, HostListener, OnDestroy, OnInit, signal } from '@angular/core';
 
 @Component({
   selector: 'app-projects',
@@ -8,14 +8,50 @@ import { Component, OnDestroy, OnInit } from '@angular/core';
   styleUrl: './projects.css',
 })
 export class Projects implements OnInit, OnDestroy {
-  activeIndex = 0;
-  selectedProject: any = null;
+  /* Signals ensure UI updates reliably in zoneless Angular */
+  activeIndex = signal(0);
+  selectedProject = signal<any>(null);
+  isPaused = signal(false);
+  slideDots = signal<number[]>([0, 1, 2, 3]);
+
   private sliderInterval?: ReturnType<typeof setInterval>;
+  private readonly autoScrollMs = 3500;
 
   /* Project showcase entries */
   projects = [
     {
       number: '01',
+      title: 'Project & Issue Tracker',
+      shortTitle: 'AGILE BOARD',
+      category: 'Workflow Platform',
+      year: 'Building',
+      inProgress: true,
+      description:
+        'A Jira-inspired agile workspace currently in development for managing sprints, Kanban boards, issue tracking and team workflows.',
+      overview:
+        'Currently designing and building a Jira-style project management and issue tracking platform tailored for agile software teams to plan sprints, track bugs and tasks, configure custom statuses, and collaborate across workspaces.',
+      features: [
+        'Interactive Kanban board with status columns and task movement.',
+        'Issue creation with priorities, labels, assignees and due dates.',
+        'Sprint planning, backlog organization and progress tracking.',
+        'Project and workspace management with role-based permissions.',
+        'Configurable issue types including tasks, bugs and stories.',
+        'Comment threads and activity history for issue collaboration.',
+        'Structured REST APIs with validation and relational database schema.',
+        'Filtering and quick search across assignees, status and priority.',
+      ],
+      technologies: [
+        { name: 'Laravel', dot: 'bg-[#9A5B36]' },
+        { name: 'Angular', dot: 'bg-[#2F5143]' },
+        { name: 'MySQL', dot: 'bg-[#B37D4C]' },
+        { name: 'REST APIs', dot: 'bg-[#2F5143]' },
+        { name: 'RBAC', dot: 'bg-[#504941]' },
+        { name: 'Kanban', dot: 'bg-[#7E4829]' },
+      ],
+      visual: 'jira',
+    },
+    {
+      number: '02',
       title: 'Quality Management System',
       shortTitle: 'QMS',
       category: 'Enterprise Platform',
@@ -35,17 +71,17 @@ export class Projects implements OnInit, OnDestroy {
         'Built audit logging for create, update and status-change events.',
       ],
       technologies: [
-        { name: 'Laravel', dot: 'bg-[#8C5E3C]' },
-        { name: 'MySQL', dot: 'bg-[#A67C52]' },
-        { name: 'REST APIs', dot: 'bg-[#436153]' },
-        { name: 'RBAC', dot: 'bg-[#5A534B]' },
-        { name: 'Queue Jobs', dot: 'bg-[#436153]' },
-        { name: 'Excel', dot: 'bg-[#6E675E]' },
+        { name: 'Laravel', dot: 'bg-[#9A5B36]' },
+        { name: 'MySQL', dot: 'bg-[#B37D4C]' },
+        { name: 'REST APIs', dot: 'bg-[#2F5143]' },
+        { name: 'RBAC', dot: 'bg-[#504941]' },
+        { name: 'Queue Jobs', dot: 'bg-[#2F5143]' },
+        { name: 'Excel', dot: 'bg-[#6F665C]' },
       ],
       visual: 'qms',
     },
     {
-      number: '02',
+      number: '03',
       title: 'Low-Code Admin Console',
       shortTitle: 'LOW-CODE',
       category: 'Configuration Platform',
@@ -65,17 +101,17 @@ export class Projects implements OnInit, OnDestroy {
         'Stored validation rules as reusable configuration.',
       ],
       technologies: [
-        { name: 'Laravel', dot: 'bg-[#8C5E3C]' },
-        { name: 'React.js', dot: 'bg-[#436153]' },
-        { name: 'Inertia.js', dot: 'bg-[#7A543E]' },
-        { name: 'MySQL', dot: 'bg-[#A67C52]' },
-        { name: 'REST APIs', dot: 'bg-[#436153]' },
-        { name: 'Postman', dot: 'bg-[#6E675E]' },
+        { name: 'Laravel', dot: 'bg-[#9A5B36]' },
+        { name: 'React.js', dot: 'bg-[#2F5143]' },
+        { name: 'Inertia.js', dot: 'bg-[#7E4829]' },
+        { name: 'MySQL', dot: 'bg-[#B37D4C]' },
+        { name: 'REST APIs', dot: 'bg-[#2F5143]' },
+        { name: 'Postman', dot: 'bg-[#6F665C]' },
       ],
       visual: 'lowcode',
     },
     {
-      number: '03',
+      number: '04',
       title: 'Logistics & Transport',
       shortTitle: 'LOGISTICS',
       category: 'Business Platform',
@@ -95,15 +131,15 @@ export class Projects implements OnInit, OnDestroy {
         'Implemented recurring billing and payment reconciliation.',
       ],
       technologies: [
-        { name: 'Angular', dot: 'bg-[#8C5E3C]' },
-        { name: 'Razorpay', dot: 'bg-[#5A534B]' },
-        { name: 'API Integration', dot: 'bg-[#436153]' },
-        { name: 'PDF', dot: 'bg-[#A67C52]' },
+        { name: 'Angular', dot: 'bg-[#9A5B36]' },
+        { name: 'Razorpay', dot: 'bg-[#504941]' },
+        { name: 'API Integration', dot: 'bg-[#2F5143]' },
+        { name: 'PDF', dot: 'bg-[#B37D4C]' },
       ],
       visual: 'logistics',
     },
     {
-      number: '04',
+      number: '05',
       title: 'Reminder App',
       shortTitle: 'REMINDER',
       category: 'Mobile Application',
@@ -123,15 +159,15 @@ export class Projects implements OnInit, OnDestroy {
         'Focused on simple and distraction-free task organization.',
       ],
       technologies: [
-        { name: 'React Native', dot: 'bg-[#436153]' },
-        { name: 'JavaScript', dot: 'bg-[#A67C52]' },
-        { name: 'Notifications', dot: 'bg-[#8C5E3C]' },
-        { name: 'Mobile UI', dot: 'bg-[#5A534B]' },
+        { name: 'React Native', dot: 'bg-[#2F5143]' },
+        { name: 'JavaScript', dot: 'bg-[#B37D4C]' },
+        { name: 'Notifications', dot: 'bg-[#9A5B36]' },
+        { name: 'Mobile UI', dot: 'bg-[#504941]' },
       ],
       visual: 'reminder',
     },
     {
-      number: '05',
+      number: '06',
       title: 'Personal Developer Portfolio',
       shortTitle: 'PORTFOLIO',
       category: 'Personal Website',
@@ -148,66 +184,102 @@ export class Projects implements OnInit, OnDestroy {
         'Added detailed project information through interactive modal views.',
         'Built responsive project and experience sections.',
         'Integrated direct contact, WhatsApp and professional links.',
-        'Focused on performance, accessibility and maintainable component structure.'
+        'Focused on performance, accessibility and maintainable component structure.',
       ],
       technologies: [
-        { name: 'Angular', dot: 'bg-[#8C5E3C]' },
-        { name: 'TypeScript', dot: 'bg-[#5A534B]' },
-        { name: 'Tailwind CSS', dot: 'bg-[#436153]' },
-        { name: 'HTML', dot: 'bg-[#A67C52]' },
-        { name: 'CSS', dot: 'bg-[#7A543E]' }
+        { name: 'Angular', dot: 'bg-[#9A5B36]' },
+        { name: 'TypeScript', dot: 'bg-[#504941]' },
+        { name: 'Tailwind CSS', dot: 'bg-[#2F5143]' },
+        { name: 'HTML', dot: 'bg-[#B37D4C]' },
+        { name: 'CSS', dot: 'bg-[#7E4829]' },
       ],
       visual: 'portfolio',
-      liveUrl: ''
-    }
+      liveUrl: '',
+    },
   ];
 
   ngOnInit(): void {
-    /* Auto-advance slider */
-    this.sliderInterval = setInterval(() => this.nextProject(), 6000);
+    this.syncSlideDots();
+    this.startAutoScroll();
   }
 
   ngOnDestroy(): void {
-    if (this.sliderInterval) {
-      clearInterval(this.sliderInterval);
+    this.stopAutoScroll();
+  }
+
+  @HostListener('window:resize')
+  onResize(): void {
+    this.syncSlideDots();
+    const maxIndex = this.getMaxIndex();
+    if (this.activeIndex() > maxIndex) {
+      this.activeIndex.set(maxIndex);
     }
   }
 
-  nextProject(): void {
-    const mobile = window.innerWidth < 768;
-    const tablet = window.innerWidth < 1024;
-    const visibleCards = mobile ? 1 : tablet ? 2 : 3;
-    const maxIndex = Math.max(this.projects.length - visibleCards, 0);
+  getMaxIndex(): number {
+    const width = typeof window !== 'undefined' ? window.innerWidth : 1280;
+    const visibleCards = width < 768 ? 1 : width < 1024 ? 2 : 3;
+    return Math.max(this.projects.length - visibleCards, 0);
+  }
 
-    this.activeIndex =
-      this.activeIndex < maxIndex
-        ? this.activeIndex + 1
-        : 0;
+  private syncSlideDots(): void {
+    const count = this.getMaxIndex() + 1;
+    this.slideDots.set(Array.from({ length: count }, (_, i) => i));
+  }
+
+  private startAutoScroll(): void {
+    this.stopAutoScroll();
+    this.sliderInterval = setInterval(() => {
+      if (!this.isPaused() && !this.selectedProject()) {
+        this.advanceSlide();
+      }
+    }, this.autoScrollMs);
+  }
+
+  private stopAutoScroll(): void {
+    if (this.sliderInterval) {
+      clearInterval(this.sliderInterval);
+      this.sliderInterval = undefined;
+    }
+  }
+
+  pauseAutoScroll(): void {
+    this.isPaused.set(true);
+  }
+
+  resumeAutoScroll(): void {
+    this.isPaused.set(false);
+  }
+
+  private advanceSlide(): void {
+    const maxIndex = this.getMaxIndex();
+    this.activeIndex.update((current) => (current < maxIndex ? current + 1 : 0));
+  }
+
+  nextProject(): void {
+    this.advanceSlide();
+    this.startAutoScroll();
   }
 
   previousProject(): void {
-    const mobile = window.innerWidth < 768;
-    const tablet = window.innerWidth < 1024;
-    const visibleCards = mobile ? 1 : tablet ? 2 : 3;
-    const maxIndex = Math.max(this.projects.length - visibleCards, 0);
-
-    this.activeIndex =
-      this.activeIndex > 0
-        ? this.activeIndex - 1
-        : maxIndex;
+    const maxIndex = this.getMaxIndex();
+    this.activeIndex.update((current) => (current > 0 ? current - 1 : maxIndex));
+    this.startAutoScroll();
   }
 
   selectProject(index: number): void {
-    this.activeIndex = index;
+    const maxIndex = this.getMaxIndex();
+    this.activeIndex.set(Math.min(index, maxIndex));
+    this.startAutoScroll();
   }
 
   openProject(project: any): void {
-    this.selectedProject = project;
+    this.selectedProject.set(project);
     document.body.style.overflow = 'hidden';
   }
 
   closeProject(): void {
-    this.selectedProject = null;
+    this.selectedProject.set(null);
     document.body.style.overflow = '';
   }
 }
