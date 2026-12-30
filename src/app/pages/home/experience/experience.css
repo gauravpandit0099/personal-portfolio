@@ -1,32 +1,20 @@
-/* Experience reveal */
+/* Experience soft entrance */
 .experience-entry {
   opacity: 0;
-  transform: translateY(45px);
-  animation: experienceReveal 0.9s cubic-bezier(.22, 1, .36, 1) forwards;
+  transform: translateY(24px);
+  animation: experienceReveal 0.8s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
-/* Timeline beam */
+/* Gentle vertical ambient shimmer */
 .experience-beam {
-  animation: timelineBeam 4s cubic-bezier(.45, 0, .55, 1) infinite;
-}
-
-/* Technology reveal */
-.experience-entry .experience-tech {
-  opacity: .65;
-  transform: translateY(4px);
-}
-
-.experience-entry:hover .experience-tech {
-  opacity: 1;
-  transform: translateY(0);
+  animation: timelineBeam 6.5s ease-in-out infinite;
 }
 
 @keyframes experienceReveal {
   from {
     opacity: 0;
-    transform: translateY(45px);
+    transform: translateY(24px);
   }
-
   to {
     opacity: 1;
     transform: translateY(0);
@@ -35,15 +23,15 @@
 
 @keyframes timelineBeam {
   0% {
-    transform: translateY(-140px);
+    transform: translateY(-120px);
+    opacity: 0;
   }
-
-  50% {
-    transform: translateY(500px);
+  20%, 80% {
+    opacity: 1;
   }
-
   100% {
-    transform: translateY(900px);
+    transform: translateY(680px);
+    opacity: 0;
   }
 }
 
@@ -56,5 +44,6 @@
 
   .experience-beam {
     animation: none;
+    opacity: 0;
   }
 }

@@ -12,7 +12,7 @@ export class Projects implements OnInit, OnDestroy {
   selectedProject: any = null;
   private sliderInterval?: ReturnType<typeof setInterval>;
 
-  /* projects description */
+  /* Project showcase entries */
   projects = [
     {
       number: '01',
@@ -35,12 +35,12 @@ export class Projects implements OnInit, OnDestroy {
         'Built audit logging for create, update and status-change events.',
       ],
       technologies: [
-        { name: 'Laravel', color: 'text-red-400' },
-        { name: 'MySQL', color: 'text-amber-400' },
-        { name: 'REST APIs', color: 'text-cyan-400' },
-        { name: 'RBAC', color: 'text-violet-400' },
-        { name: 'Queue Jobs', color: 'text-emerald-400' },
-        { name: 'Excel', color: 'text-green-400' },
+        { name: 'Laravel', dot: 'bg-[#8C5E3C]' },
+        { name: 'MySQL', dot: 'bg-[#A67C52]' },
+        { name: 'REST APIs', dot: 'bg-[#436153]' },
+        { name: 'RBAC', dot: 'bg-[#5A534B]' },
+        { name: 'Queue Jobs', dot: 'bg-[#436153]' },
+        { name: 'Excel', dot: 'bg-[#6E675E]' },
       ],
       visual: 'qms',
     },
@@ -65,12 +65,12 @@ export class Projects implements OnInit, OnDestroy {
         'Stored validation rules as reusable configuration.',
       ],
       technologies: [
-        { name: 'Laravel', color: 'text-red-400' },
-        { name: 'React.js', color: 'text-sky-400' },
-        { name: 'Inertia.js', color: 'text-pink-400' },
-        { name: 'MySQL', color: 'text-amber-400' },
-        { name: 'REST APIs', color: 'text-cyan-400' },
-        { name: 'Postman', color: 'text-orange-400' },
+        { name: 'Laravel', dot: 'bg-[#8C5E3C]' },
+        { name: 'React.js', dot: 'bg-[#436153]' },
+        { name: 'Inertia.js', dot: 'bg-[#7A543E]' },
+        { name: 'MySQL', dot: 'bg-[#A67C52]' },
+        { name: 'REST APIs', dot: 'bg-[#436153]' },
+        { name: 'Postman', dot: 'bg-[#6E675E]' },
       ],
       visual: 'lowcode',
     },
@@ -95,10 +95,10 @@ export class Projects implements OnInit, OnDestroy {
         'Implemented recurring billing and payment reconciliation.',
       ],
       technologies: [
-        { name: 'Angular', color: 'text-violet-400' },
-        { name: 'Razorpay', color: 'text-blue-400' },
-        { name: 'API Integration', color: 'text-emerald-400' },
-        { name: 'PDF', color: 'text-orange-400' },
+        { name: 'Angular', dot: 'bg-[#8C5E3C]' },
+        { name: 'Razorpay', dot: 'bg-[#5A534B]' },
+        { name: 'API Integration', dot: 'bg-[#436153]' },
+        { name: 'PDF', dot: 'bg-[#A67C52]' },
       ],
       visual: 'logistics',
     },
@@ -123,10 +123,10 @@ export class Projects implements OnInit, OnDestroy {
         'Focused on simple and distraction-free task organization.',
       ],
       technologies: [
-        { name: 'React Native', color: 'text-cyan-400' },
-        { name: 'JavaScript', color: 'text-yellow-400' },
-        { name: 'Notifications', color: 'text-emerald-400' },
-        { name: 'Mobile UI', color: 'text-violet-400' },
+        { name: 'React Native', dot: 'bg-[#436153]' },
+        { name: 'JavaScript', dot: 'bg-[#A67C52]' },
+        { name: 'Notifications', dot: 'bg-[#8C5E3C]' },
+        { name: 'Mobile UI', dot: 'bg-[#5A534B]' },
       ],
       visual: 'reminder',
     },
@@ -151,11 +151,11 @@ export class Projects implements OnInit, OnDestroy {
         'Focused on performance, accessibility and maintainable component structure.'
       ],
       technologies: [
-        { name: 'Angular', color: 'text-violet-400' },
-        { name: 'TypeScript', color: 'text-blue-400' },
-        { name: 'Tailwind CSS', color: 'text-cyan-400' },
-        { name: 'HTML', color: 'text-orange-400' },
-        { name: 'CSS', color: 'text-sky-400' }
+        { name: 'Angular', dot: 'bg-[#8C5E3C]' },
+        { name: 'TypeScript', dot: 'bg-[#5A534B]' },
+        { name: 'Tailwind CSS', dot: 'bg-[#436153]' },
+        { name: 'HTML', dot: 'bg-[#A67C52]' },
+        { name: 'CSS', dot: 'bg-[#7A543E]' }
       ],
       visual: 'portfolio',
       liveUrl: ''
@@ -163,12 +163,11 @@ export class Projects implements OnInit, OnDestroy {
   ];
 
   ngOnInit(): void {
-    /* auto slide code */
-    this.sliderInterval = setInterval(() => this.nextProject(), 5000);
+    /* Auto-advance slider */
+    this.sliderInterval = setInterval(() => this.nextProject(), 6000);
   }
 
   ngOnDestroy(): void {
-    /* stop slider */
     if (this.sliderInterval) {
       clearInterval(this.sliderInterval);
     }

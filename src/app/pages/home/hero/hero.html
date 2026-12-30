@@ -1,106 +1,93 @@
-<!-- hero section -->
+<!-- Hero section -->
 <section
-  class="relative flex min-h-[100svh] items-center overflow-hidden px-5 pb-12 pt-28 sm:px-6 sm:pb-16 lg:px-10"
+  class="relative flex min-h-[100svh] items-center overflow-hidden px-5 pb-14 pt-28 sm:px-6 sm:pb-20 lg:px-10"
 >
-  <!-- background glow -->
   <div
-    class="pointer-events-none absolute inset-0 -z-10 bg-[radial-gradient(circle_at_72%_42%,rgba(139,92,246,0.16),transparent_27%),radial-gradient(circle_at_20%_75%,rgba(6,182,212,0.07),transparent_25%)]"
-  ></div>
-  <div
-    class="pointer-events-none absolute inset-0 -z-10 opacity-[0.035] [background-image:linear-gradient(rgba(255,255,255,1)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,1)_1px,transparent_1px)] [background-size:70px_70px]"
-  ></div>
-
-  <div
-    class="mx-auto grid w-full max-w-7xl items-center gap-10 sm:gap-14 lg:grid-cols-[1.08fr_.92fr]"
+    class="mx-auto grid w-full max-w-7xl items-center gap-12 sm:gap-16 lg:grid-cols-[1.12fr_.88fr]"
   >
-    <!-- hero content -->
+    <!-- Hero content -->
     <div class="hero-content relative">
-      <!-- status -->
+      <!-- Availability pill -->
       <div
-        class="mb-7 inline-flex items-center gap-3 rounded-full border border-white/[0.07] bg-white/[0.025] px-4 py-2 backdrop-blur-xl"
+        class="mb-7 inline-flex items-center gap-3 rounded-full border border-[#1A1816]/[0.08] bg-white/70 px-4 py-2 shadow-[0_8px_24px_-16px_rgba(44,34,26,0.16)] backdrop-blur-xl"
       >
         <span class="relative flex h-2 w-2">
           <span
-            class="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-60"
+            class="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#436153] opacity-40"
           ></span>
-          <span
-            class="relative h-2 w-2 rounded-full bg-emerald-400 shadow-[0_0_14px_rgba(52,211,153,.8)]"
-          ></span>
+          <span class="relative h-2 w-2 rounded-full bg-[#436153]"></span>
         </span>
-        <span class="text-[10px] font-medium uppercase tracking-[0.24em] text-neutral-400">
+        <span class="text-[10px] font-medium uppercase tracking-[0.22em] text-[#5A534B]">
           Open to building great things
         </span>
-        <span class="hidden h-3 w-px bg-white/10 sm:block"></span>
-        <span class="hidden text-[10px] uppercase tracking-[0.2em] text-violet-400 sm:block">
+        <span class="hidden h-3 w-px bg-[#1A1816]/10 sm:block"></span>
+        <span class="hidden font-mono text-[10px] tracking-[0.16em] text-[#8C5E3C] sm:block">
           2026
         </span>
       </div>
 
-      <!-- role -->
+      <!-- Role eyebrow -->
       <div class="mb-5 flex items-center gap-3">
-        <span class="h-px w-8 bg-violet-500"></span>
-        <p class="font-display text-xs font-medium uppercase tracking-[0.35em] text-violet-400">
+        <span class="h-px w-8 bg-[#8C5E3C]/65"></span>
+        <p class="font-mono text-[11px] font-medium uppercase tracking-[0.28em] text-[#8C5E3C]">
           Full Stack Developer
         </p>
       </div>
 
-      <!-- headline -->
+      <!-- Headline -->
       <h1
-        class="max-w-5xl font-display text-[clamp(3.2rem,13vw,7.8rem)] font-semibold leading-[0.86] tracking-[-0.07em] text-white sm:text-[clamp(3.8rem,8vw,7.8rem)]"
+        class="max-w-4xl font-display text-[clamp(2.9rem,11vw,6.2rem)] font-semibold leading-[0.96] tracking-[-0.045em] text-[#1A1816] sm:text-[clamp(3.6rem,7vw,6.4rem)]"
       >
         Building
-        <span class="hero-gradient block">digital</span>
-        experiences<span class="text-violet-500">.</span>
+        <span class="editorial-accent block text-[1.12em] leading-[0.92]">digital</span>
+        experiences<span class="text-[#8C5E3C]">.</span>
       </h1>
 
-      <!-- intro -->
-      <div class="mt-7 max-w-2xl sm:mt-9">
-        <p class="text-sm leading-7 text-neutral-400 sm:text-base sm:leading-8 md:text-lg">
+      <!-- Intro -->
+      <div class="mt-7 max-w-xl sm:mt-8">
+        <p class="text-[15px] leading-7 text-[#5A534B] sm:text-base sm:leading-8 md:text-[17px]">
           I design and engineer
-          <span class="font-medium text-white">scalable digital products</span>
-          where thoughtful interfaces meet powerful technology —
-          <span class="text-violet-400">Angular</span>
+          <span class="font-medium text-[#1A1816]">scalable digital products</span>
+          where thoughtful interfaces meet reliable architecture —
+          <span class="font-medium text-[#1A1816]">Angular</span>
           on the frontend,
-          <span class="text-cyan-400">Laravel</span>
+          <span class="font-medium text-[#8C5E3C]">Laravel</span>
           behind the scenes.
         </p>
       </div>
 
-      <!-- quote -->
+      <!-- Quote -->
       <div
-        class="group relative mt-6 max-w-xl overflow-hidden rounded-2xl border border-white/[0.07] bg-white/[0.025] p-4 backdrop-blur-xl transition duration-500 hover:border-violet-500/20 hover:bg-white/[0.04] sm:mt-7 sm:p-5"
+        class="group relative mt-7 max-w-lg rounded-2xl border border-[#1A1816]/[0.07] bg-white/60 p-4 shadow-[0_10px_30px_-20px_rgba(44,34,26,0.14)] backdrop-blur-lg transition-all duration-400 hover:border-[#8C5E3C]/20 hover:bg-white/80 sm:p-5"
       >
         <div
-          class="absolute left-0 top-0 h-full w-px bg-gradient-to-b from-violet-500 via-violet-500/40 to-transparent"
+          class="absolute left-0 top-4 bottom-4 w-[2px] rounded-full bg-[#8C5E3C]/45"
         ></div>
-        <div class="flex gap-4">
-          <span class="font-serif text-3xl leading-none text-violet-400/60">“</span>
-          <div>
-            <p class="font-display text-sm italic leading-6 text-neutral-300 md:text-base">
-              The people who are crazy enough to think they can change the world are the ones who
-              do.
-            </p>
-            <div class="mt-3 flex items-center gap-3">
-              <span class="h-px w-5 bg-violet-500/50"></span>
-              <span class="text-[10px] uppercase tracking-[0.25em] text-violet-400">
-                Steve Jobs
-              </span>
-            </div>
+        <div class="pl-3.5">
+          <p class="font-serif-editorial text-[19px] italic leading-7 text-[#3A3530] md:text-[21px]">
+            “The people who are crazy enough to think they can change the world are the ones who
+            do.”
+          </p>
+          <div class="mt-2.5 flex items-center gap-2.5">
+            <span class="h-px w-4 bg-[#8C5E3C]/45"></span>
+            <span class="font-mono text-[10px] uppercase tracking-[0.22em] text-[#787066]">
+              Steve Jobs
+            </span>
           </div>
         </div>
       </div>
 
-      <!-- actions -->
+      <!-- Actions -->
       <div class="mt-8 flex flex-wrap items-center gap-3 sm:mt-9">
         <a
           href="#projects"
           data-cursor="button"
-          class="group inline-flex items-center gap-3 rounded-full bg-white px-5 py-3 text-xs font-semibold text-black transition-all duration-300 hover:-translate-y-0.5 hover:bg-violet-500 hover:text-white hover:shadow-[0_12px_35px_rgba(139,92,246,.2)]"
+          class="group inline-flex items-center gap-3 rounded-full bg-[#1A1816] px-6 py-3 text-xs font-medium tracking-[0.01em] text-[#FBF9F6] shadow-[0_14px_30px_-14px_rgba(26,24,22,0.42)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#8C5E3C] hover:shadow-[0_16px_34px_-14px_rgba(140,94,60,0.42)]"
         >
           <span>Explore My Work</span>
 
           <span
-            class="flex h-6 w-6 items-center justify-center rounded-full bg-black/[.08] text-[11px] transition-transform duration-300 group-hover:rotate-45 group-hover:bg-white/10"
+            class="flex h-6 w-6 items-center justify-center rounded-full bg-white/[0.12] text-[11px] transition-transform duration-300 group-hover:rotate-45 group-hover:bg-white/[0.2]"
           >
             ↗
           </span>
@@ -111,135 +98,126 @@
           target="_blank"
           rel="noreferrer"
           data-cursor="button"
-          class="group inline-flex items-center gap-3 rounded-full border border-white/10 bg-white/[.02] px-5 py-3 text-xs font-medium text-neutral-300 transition-all duration-300 hover:-translate-y-0.5 hover:border-violet-400/30 hover:bg-violet-500/[.06] hover:text-white"
+          class="group inline-flex items-center gap-2.5 rounded-full border border-[#1A1816]/[0.12] bg-white/65 px-6 py-3 text-xs font-medium text-[#3A3530] backdrop-blur-md transition-all duration-300 hover:-translate-y-0.5 hover:border-[#8C5E3C]/35 hover:bg-white/95 hover:text-[#1A1816]"
         >
           <span>View Resume</span>
 
-          <span
-            class="text-violet-400 transition-transform duration-300 group-hover:translate-y-0.5"
-          >
+          <span class="text-[#8C5E3C] transition-transform duration-300 group-hover:translate-y-0.5">
             ↓
           </span>
         </a>
       </div>
 
-      <!-- tech stack -->
+      <!-- Tech stack -->
       <div class="mt-8 flex flex-wrap items-center gap-2 sm:mt-10">
-        <span class="mr-2 text-[9px] uppercase tracking-[0.25em] text-neutral-600">Stack</span>
+        <span class="mr-1.5 font-mono text-[10px] uppercase tracking-[0.22em] text-[#787066]">
+          Stack
+        </span>
         <span
-          class="rounded-full border border-red-400/10 bg-red-400/5 px-3 py-1.5 text-[10px] uppercase tracking-[0.15em] text-red-400"
-          >Laravel</span
+          class="rounded-full border border-[#1A1816]/[0.08] bg-white/55 px-3 py-1 font-mono text-[10px] tracking-[0.06em] text-[#4A433C]"
         >
+          Laravel
+        </span>
         <span
-          class="rounded-full border border-violet-400/10 bg-violet-400/5 px-3 py-1.5 text-[10px] uppercase tracking-[0.15em] text-violet-400"
-          >Angular</span
+          class="rounded-full border border-[#1A1816]/[0.08] bg-white/55 px-3 py-1 font-mono text-[10px] tracking-[0.06em] text-[#4A433C]"
         >
+          Angular
+        </span>
         <span
-          class="rounded-full border border-cyan-400/10 bg-cyan-400/5 px-3 py-1.5 text-[10px] uppercase tracking-[0.15em] text-cyan-400"
-          >TypeScript</span
+          class="rounded-full border border-[#1A1816]/[0.08] bg-white/55 px-3 py-1 font-mono text-[10px] tracking-[0.06em] text-[#4A433C]"
         >
+          TypeScript
+        </span>
         <span
-          class="rounded-full border border-white/10 bg-white/[0.03] px-3 py-1.5 text-[10px] uppercase tracking-[0.15em] text-neutral-400"
-          >REST API</span
+          class="rounded-full border border-[#1A1816]/[0.08] bg-white/55 px-3 py-1 font-mono text-[10px] tracking-[0.06em] text-[#4A433C]"
         >
+          REST APIs
+        </span>
       </div>
     </div>
 
-    <!-- hero visual -->
-    <!-- hero visual -->
-    <div class="hero-visual relative mx-auto aspect-square w-full max-w-[540px]">
-      <!-- ambient glow -->
+    <!-- Hero visual -->
+    <div class="hero-visual relative mx-auto aspect-square w-full max-w-[490px]">
+      <!-- Soft ambient diffused halo -->
       <div
-        class="absolute left-1/2 top-1/2 h-[45%] w-[45%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-violet-600/10 blur-[110px]"
+        class="pointer-events-none absolute left-1/2 top-1/2 h-[72%] w-[72%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(circle,rgba(212,184,154,0.34)_0%,rgba(195,210,199,0.2)_48%,transparent_72%)] blur-2xl"
       ></div>
 
-      <!-- static rings (percentage-based inset keeps them concentric with the card at any size) -->
-      <div class="absolute inset-[16%] rounded-full border border-violet-500/20"></div>
-      <div class="absolute inset-[9%] rounded-full border border-cyan-400/10"></div>
+      <!-- Subtle concentric architectural rings -->
+      <div class="absolute inset-[13%] rounded-full border border-[#1A1816]/[0.06]"></div>
+      <div class="absolute inset-[5%] rounded-full border border-[#8C5E3C]/[0.1]"></div>
 
-      <!-- center glow -->
+      <!-- Frosted minimal code card -->
       <div
-        class="absolute left-1/2 top-1/2 h-[45%] w-[45%] -translate-x-1/2 -translate-y-1/2 rounded-full bg-gradient-to-br from-violet-500/10 via-transparent to-cyan-500/10 blur-2xl"
-      ></div>
-
-      <!-- code card -->
-      <div
-        class="hero-card absolute left-1/2 top-1/2 w-[80%] min-w-[210px] max-w-[310px] -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-3xl border border-white/10 bg-black/75 p-3.5 shadow-[0_30px_100px_rgba(0,0,0,.7)] backdrop-blur-2xl transition duration-700 hover:scale-[1.03] max-[380px]:p-3 sm:p-5"
+        class="hero-card absolute left-1/2 top-1/2 w-[82%] min-w-[230px] max-w-[330px] -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-[1.75rem] border border-[#1A1816]/[0.08] bg-white/82 p-5 shadow-[0_32px_70px_-28px_rgba(58,44,32,0.22),0_1px_2px_rgba(26,24,22,0.04)] backdrop-blur-2xl transition-transform duration-700 hover:scale-[1.02] sm:p-6"
       >
-        <!-- card header -->
-        <div class="mb-5 flex items-center justify-between sm:mb-8">
-          <div class="flex items-center gap-2">
-            <span class="h-2 w-2 rounded-full bg-red-400"></span>
-            <span class="h-2 w-2 rounded-full bg-yellow-400"></span>
-            <span class="h-2 w-2 rounded-full bg-emerald-400"></span>
+        <!-- Card header -->
+        <div class="mb-6 flex items-center justify-between border-b border-[#1A1816]/[0.06] pb-4">
+          <div class="flex items-center gap-1.5">
+            <span class="h-2 w-2 rounded-full bg-[#D8CFC3]"></span>
+            <span class="h-2 w-2 rounded-full bg-[#C7BBAE]"></span>
+            <span class="h-2 w-2 rounded-full bg-[#8C5E3C]/55"></span>
           </div>
-          <span class="font-mono text-[8px] tracking-[0.2em] text-neutral-600 sm:text-[9px]"
-            >DEV_01</span
-          >
+          <span class="font-mono text-[9px] uppercase tracking-[0.22em] text-[#787066]">
+            PROFILE_01
+          </span>
         </div>
 
-        <!-- code preview -->
-        <div
-          class="space-y-2 font-mono text-[8px] leading-relaxed sm:space-y-3 sm:text-[9px] md:text-xs"
-        >
+        <!-- Code preview -->
+        <div class="space-y-2.5 font-mono text-[11px] leading-relaxed sm:text-xs">
           <div>
-            <span class="text-violet-400">const</span>
-            <span class="text-white"> developer</span> =
+            <span class="text-[#8C5E3C]">const</span>
+            <span class="font-medium text-[#1A1816]"> developer</span>
+            <span class="text-[#9B9287]"> =</span>
           </div>
-          <div class="pl-4 text-neutral-600">&#123;</div>
+          <div class="pl-4 text-[#9B9287]">&#123;</div>
           <div class="pl-8">
-            <span class="text-cyan-400">role</span>:
-            <span class="text-neutral-300">'Full Stack'</span>,
-          </div>
-          <div class="pl-8">
-            <span class="text-cyan-400">frontend</span>:
-            <span class="text-neutral-300">'Angular'</span>,
+            <span class="text-[#436153]">role</span><span class="text-[#9B9287]">:</span>
+            <span class="text-[#3A3530]"> 'Full Stack'</span><span class="text-[#9B9287]">,</span>
           </div>
           <div class="pl-8">
-            <span class="text-cyan-400">backend</span>:
-            <span class="text-neutral-300">'Laravel'</span>,
+            <span class="text-[#436153]">frontend</span><span class="text-[#9B9287]">:</span>
+            <span class="text-[#3A3530]"> 'Angular'</span><span class="text-[#9B9287]">,</span>
           </div>
           <div class="pl-8">
-            <span class="text-cyan-400">mindset</span>:
-            <span class="text-emerald-400">'Build'</span>
+            <span class="text-[#436153]">backend</span><span class="text-[#9B9287]">:</span>
+            <span class="text-[#3A3530]"> 'Laravel'</span><span class="text-[#9B9287]">,</span>
           </div>
-          <div class="pl-4 text-neutral-600">&#125;;</div>
+          <div class="pl-8">
+            <span class="text-[#436153]">mindset</span><span class="text-[#9B9287]">:</span>
+            <span class="text-[#8C5E3C]"> 'Craft'</span>
+          </div>
+          <div class="pl-4 text-[#9B9287]">&#125;;</div>
         </div>
 
-        <!-- card footer -->
+        <!-- Card footer -->
         <div
-          class="mt-5 flex items-center justify-between border-t border-white/[0.06] pt-3 sm:mt-8 sm:pt-4"
+          class="mt-6 flex items-center justify-between border-t border-[#1A1816]/[0.06] pt-4"
         >
-          <span
-            class="text-[8px] uppercase tracking-[0.15em] text-neutral-600 sm:text-[9px] sm:tracking-[0.18em]"
-          >
+          <span class="font-mono text-[9px] uppercase tracking-[0.18em] text-[#787066]">
             Building the web
           </span>
-          <span class="flex items-center gap-2 text-[8px] text-emerald-400 sm:text-[9px]">
-            <span
-              class="h-1.5 w-1.5 rounded-full bg-emerald-400 shadow-[0_0_10px_rgba(52,211,153,.8)]"
-            ></span>
-            Online
+          <span class="flex items-center gap-1.5 font-mono text-[9px] font-medium text-[#436153]">
+            <span class="h-1.5 w-1.5 rounded-full bg-[#436153]"></span>
+            Available
           </span>
         </div>
       </div>
 
-      <!-- visual label -->
-      <div class="absolute bottom-[3%] left-1/2 -translate-x-1/2 text-center">
-        <p
-          class="text-[8px] uppercase tracking-[0.3em] text-neutral-700 sm:text-[9px] sm:tracking-[0.35em]"
-        >
+      <!-- Subtle visual caption -->
+      <div class="absolute bottom-[1%] left-1/2 -translate-x-1/2 text-center">
+        <p class="font-mono text-[9px] uppercase tracking-[0.32em] text-[#8C8277]">
           Design · Code · Deploy
         </p>
       </div>
     </div>
   </div>
 
-  <!-- scroll indicator -->
+  <!-- Scroll indicator -->
   <div
-    class="absolute bottom-7 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 md:flex"
+    class="absolute bottom-6 left-1/2 hidden -translate-x-1/2 flex-col items-center gap-2 md:flex"
   >
-    <span class="text-[8px] uppercase tracking-[0.4em] text-neutral-700">Scroll</span>
-    <span class="h-8 w-px bg-gradient-to-b from-violet-500/70 to-transparent"></span>
+    <span class="font-mono text-[9px] uppercase tracking-[0.35em] text-[#8C8277]">Scroll</span>
+    <span class="h-8 w-px bg-gradient-to-b from-[#8C5E3C]/55 to-transparent"></span>
   </div>
 </section>

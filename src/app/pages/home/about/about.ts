@@ -17,14 +17,14 @@ export class About {
 
   /* Core technologies */
   technologies = [
-    { name: 'PHP', color: 'text-blue-400' },
-    { name: 'Laravel', color: 'text-red-400' },
-    { name: 'Angular', color: 'text-violet-400' },
-    { name: 'React.js', color: 'text-cyan-400' },
-    { name: 'MySQL', color: 'text-amber-400' },
-    { name: 'TypeScript', color: 'text-blue-400' },
-    { name: 'REST APIs', color: 'text-emerald-400' },
-    { name: 'React Native', color: 'text-cyan-300' }
+    { name: 'PHP', dot: 'bg-[#787066]' },
+    { name: 'Laravel', dot: 'bg-[#8C5E3C]' },
+    { name: 'Angular', dot: 'bg-[#7A543E]' },
+    { name: 'React.js', dot: 'bg-[#436153]' },
+    { name: 'MySQL', dot: 'bg-[#A67C52]' },
+    { name: 'TypeScript', dot: 'bg-[#5A534B]' },
+    { name: 'REST APIs', dot: 'bg-[#436153]' },
+    { name: 'React Native', dot: 'bg-[#6E675E]' }
   ];
 
   /* What I work on */
