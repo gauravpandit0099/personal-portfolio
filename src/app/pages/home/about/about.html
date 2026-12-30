@@ -1,75 +1,76 @@
 <!-- About section -->
-<section id="about" class="relative overflow-hidden px-5 py-16 sm:px-6 lg:px-10 lg:py-24">
+<section
+  id="about"
+  class="section-band-warm relative overflow-hidden px-5 py-10 sm:px-6 lg:px-10 lg:py-14"
+>
   <div class="mx-auto max-w-7xl">
     <!-- Section header -->
-    <div class="mb-12 flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
+    <div class="mb-7 flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
       <div>
-        <div class="mb-4 flex items-center gap-3">
-          <span class="h-px w-8 bg-[#8C5E3C]/65"></span>
-          <span class="font-mono text-[10px] font-medium uppercase tracking-[0.28em] text-[#8C5E3C]">
+        <div class="mb-2.5 flex items-center gap-3">
+          <span class="h-[1.5px] w-8 bg-[#9A5B36]"></span>
+          <span class="font-mono text-[10px] font-medium uppercase tracking-[0.26em] text-[#9A5B36]">
             01 / About Me
           </span>
         </div>
 
         <h2
-          class="font-display text-4xl font-semibold leading-[0.98] tracking-[-0.04em] text-[#1A1816] md:text-5xl lg:text-6xl"
+          class="font-display text-4xl font-semibold leading-[1] tracking-[-0.04em] text-[#1C1917] md:text-5xl"
         >
-          Who I <span class="editorial-accent text-[1.12em]">am</span><span class="text-[#8C5E3C]">.</span>
+          Who I <span class="editorial-accent text-[1.1em]">am</span><span class="text-[#9A5B36]">.</span>
         </h2>
       </div>
 
-      <p class="max-w-md text-sm leading-7 text-[#5A534B]">
-        A Full Stack Developer focused on building business applications, APIs and scalable systems
-        for real-world requirements.
+      <p class="max-w-md text-sm leading-6 text-[#504941]">
+        Software engineer turning complex business workflows into calm, scalable, and dependable
+        web applications.
       </p>
     </div>
 
-    <!-- Main introduction + Snapshot -->
-    <div class="grid gap-5 lg:grid-cols-[1.25fr_.75fr]">
+    <!-- Main introduction + Forest contrast Snapshot -->
+    <div class="grid gap-4 lg:grid-cols-[1.28fr_.72fr]">
       <!-- Main introduction -->
-      <div class="surface-card rounded-[1.75rem] p-7 md:p-10">
-        <div class="mb-8 flex items-center justify-between border-b border-[#1A1816]/[0.06] pb-4">
-          <span class="font-mono text-[10px] font-medium uppercase tracking-[0.24em] text-[#8C5E3C]">
-            Profile
+      <div class="surface-card rounded-[1.5rem] p-6 md:p-8">
+        <div class="mb-5 flex items-center justify-between border-b border-[#1C1917]/[0.07] pb-3">
+          <span class="font-mono text-[10px] font-medium uppercase tracking-[0.24em] text-[#2F5143]">
+            About
           </span>
-          <span class="font-mono text-[10px] tracking-[0.16em] text-[#787066]">
-            GAURAV / 01
+          <span class="font-mono text-[10px] tracking-[0.16em] text-[#6F665C]">
+            INDORE, INDIA
           </span>
         </div>
 
-        <div class="max-w-3xl">
-          <h3
-            class="font-display text-2xl font-medium leading-[1.22] tracking-[-0.03em] text-[#1A1816] md:text-[32px]"
-          >
-            I'm Gaurav Pandit, a Full Stack Developer based in Indore, India.
-          </h3>
+        <h3
+          class="font-display text-2xl font-semibold leading-[1.24] tracking-[-0.025em] text-[#1C1917] md:text-[28px]"
+        >
+          I'm Gaurav Pandit — a Full Stack Developer building production-grade software end to end.
+        </h3>
 
-          <p class="mt-6 text-[15px] leading-7 text-[#5A534B]">
-            I have around 4 years of experience developing web and mobile applications. My main
-            focus is building applications where the frontend, backend, database and business
-            workflows work together as one reliable system.
-          </p>
+        <p class="mt-4 text-[14.5px] leading-7 text-[#504941]">
+          Over the past <span class="font-semibold text-[#1C1917]">4+ years</span>, I have delivered
+          enterprise web and mobile platforms across quality management, low-code admin consoles,
+          and logistics. I focus on clean architecture where the interface, API layer, database
+          schema, and permissions operate as one cohesive system.
+        </p>
 
-          <p class="mt-4 text-[15px] leading-7 text-[#5A534B]">
-            I primarily work with
-            <span class="font-medium text-[#8C5E3C]">Laravel</span>,
-            <span class="font-medium text-[#1A1816]">Angular</span>,
-            PHP, MySQL and REST APIs. My work includes developing enterprise applications,
-            configurable admin systems, role-based access, workflow management and third-party
-            integrations.
-          </p>
-        </div>
+        <p class="mt-3 text-[14.5px] leading-7 text-[#504941]">
+          My daily stack centers on
+          <span class="font-semibold text-[#9A5B36]">Laravel</span>,
+          <span class="font-semibold text-[#2F5143]">Angular</span>,
+          React.js, MySQL, and REST APIs — built for maintainability, performance, and real-world
+          operational clarity.
+        </p>
 
         <!-- Core technologies -->
-        <div class="mt-9 border-t border-[#1A1816]/[0.06] pt-6">
-          <p class="mb-3.5 font-mono text-[10px] uppercase tracking-[0.22em] text-[#787066]">
-            Core Technologies
+        <div class="mt-6 border-t border-[#1C1917]/[0.07] pt-5">
+          <p class="mb-3 font-mono text-[10px] font-medium uppercase tracking-[0.2em] text-[#6F665C]">
+            Core Stack
           </p>
 
           <div class="flex flex-wrap gap-2">
             @for (technology of technologies; track technology.name) {
               <span
-                class="inline-flex items-center gap-2 rounded-full border border-[#1A1816]/[0.08] bg-[#F7F5F0]/90 px-3.5 py-1.5 text-[11px] font-medium text-[#3A3530] transition duration-300 hover:-translate-y-0.5 hover:border-[#8C5E3C]/30 hover:bg-white"
+                class="inline-flex items-center gap-2 rounded-full border border-[#1C1917]/[0.09] bg-[#F5EFE5] px-3 py-1 text-[11px] font-medium text-[#2E2925] transition duration-300 hover:-translate-y-0.5 hover:border-[#2F5143]/35 hover:bg-[#DDE8E1]/65"
               >
                 <span class="h-1.5 w-1.5 rounded-full" [class]="technology.dot"></span>
                 {{ technology.name }}
@@ -79,27 +80,27 @@
         </div>
       </div>
 
-      <!-- Career snapshot -->
-      <div class="surface-card flex flex-col justify-between rounded-[1.75rem] p-7 md:p-10">
+      <!-- Rich Deep Forest Sage Career Snapshot -->
+      <div class="surface-card-forest flex flex-col justify-between rounded-[1.5rem] p-6 text-[#FCFBF7] md:p-8">
         <div>
-          <div class="mb-7 flex items-center justify-between border-b border-[#1A1816]/[0.06] pb-4">
-            <span class="font-mono text-[10px] font-medium uppercase tracking-[0.24em] text-[#787066]">
+          <div class="mb-5 flex items-center justify-between border-b border-white/12 pb-3">
+            <span class="font-mono text-[10px] font-medium uppercase tracking-[0.24em] text-[#D9A782]">
               Career Snapshot
             </span>
-            <span class="font-mono text-[10px] tracking-[0.16em] text-[#787066]">
+            <span class="font-mono text-[10px] tracking-[0.16em] text-[#DCE6DF]/60">
               / 02
             </span>
           </div>
 
-          <div class="divide-y divide-[#1A1816]/[0.07]">
+          <div class="divide-y divide-white/12">
             @for (stat of stats; track stat.label) {
-              <div class="flex items-baseline justify-between gap-4 py-6 first:pt-2">
-                <span class="text-xs font-medium text-[#5A534B]">
+              <div class="flex items-baseline justify-between gap-4 py-4 first:pt-1">
+                <span class="text-xs font-medium text-[#DCE6DF]/80">
                   {{ stat.label }}
                 </span>
 
                 <span
-                  class="font-display text-2xl font-semibold tracking-[-0.03em] text-[#1A1816] md:text-3xl"
+                  class="font-display text-2xl font-semibold tracking-[-0.03em] text-[#FCFBF7] md:text-[28px]"
                 >
                   {{ stat.value }}
                 </span>
@@ -108,11 +109,11 @@
           </div>
         </div>
 
-        <div class="mt-6 border-t border-[#1A1816]/[0.06] pt-6">
-          <p class="text-xs leading-6 text-[#6B6359]">
-            Currently working on enterprise software involving
-            <span class="font-medium text-[#1A1816]">
-              Angular, Laravel, APIs, databases and business workflows.
+        <div class="mt-5 rounded-xl border border-white/10 bg-white/[0.06] p-3.5">
+          <p class="text-xs leading-5 text-[#E5ECE7]/85">
+            Currently focused on enterprise platforms involving
+            <span class="font-medium text-[#E5B896]">
+              Laravel, React/Angular, APIs, and configurable workflows.
             </span>
           </p>
         </div>
@@ -120,52 +121,49 @@
     </div>
 
     <!-- Areas of focus -->
-    <div class="mt-10">
-      <div class="mb-5 flex items-end justify-between">
-        <div>
-          <span class="font-mono text-[10px] uppercase tracking-[0.24em] text-[#787066]">
+    <div class="mt-6">
+      <div class="mb-3.5 flex items-end justify-between">
+        <div class="flex items-center gap-3">
+          <span class="font-mono text-[10px] font-medium uppercase tracking-[0.22em] text-[#2F5143]">
             What I Do
           </span>
-          <h3 class="mt-1.5 font-display text-2xl font-semibold tracking-[-0.03em] text-[#1A1816]">
-            Areas I work in<span class="text-[#8C5E3C]">.</span>
+          <span class="h-px w-6 bg-[#2F5143]/30"></span>
+          <h3 class="font-display text-lg font-semibold tracking-[-0.02em] text-[#1C1917]">
+            Areas I work in
           </h3>
         </div>
 
-        <span class="hidden font-mono text-[10px] tracking-[0.18em] text-[#787066] sm:block">
+        <span class="hidden font-mono text-[10px] tracking-[0.18em] text-[#6F665C] sm:block">
           04 AREAS
         </span>
       </div>
 
       <div
-        class="grid gap-px overflow-hidden rounded-[1.75rem] border border-[#1A1816]/[0.08] bg-[#1A1816]/[0.08] shadow-[0_14px_40px_-24px_rgba(58,46,36,0.12)] md:grid-cols-2"
+        class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4"
       >
         @for (capability of capabilities; track capability.number) {
           <article
-            class="group bg-white/80 p-7 backdrop-blur-md transition duration-400 hover:bg-white md:p-8"
+            class="surface-card surface-card-hover group rounded-[1.25rem] p-5"
           >
-            <div class="flex items-start justify-between">
-              <span class="font-mono text-[11px] font-medium text-[#8C5E3C]">
+            <div class="flex items-center justify-between">
+              <span class="rounded-md bg-[#F2E2D5] px-2 py-0.5 font-mono text-[10px] font-medium text-[#9A5B36]">
                 {{ capability.number }}
               </span>
 
               <span
-                class="text-sm text-[#A59C90] transition duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#8C5E3C]"
+                class="text-sm text-[#A59C90] transition duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#2F5143]"
               >
                 ↗
               </span>
             </div>
 
-            <h4 class="mt-8 font-display text-xl font-semibold tracking-[-0.025em] text-[#1A1816]">
+            <h4 class="mt-4 font-display text-base font-semibold tracking-[-0.02em] text-[#1C1917]">
               {{ capability.title }}
             </h4>
 
-            <p class="mt-3 max-w-md text-[13px] leading-6 text-[#5A534B]">
+            <p class="mt-2 text-xs leading-5 text-[#504941]">
               {{ capability.description }}
             </p>
-
-            <div
-              class="mt-6 h-[1.5px] w-0 rounded-full bg-[#8C5E3C] transition-all duration-500 group-hover:w-12"
-            ></div>
           </article>
         }
       </div>

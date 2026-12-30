@@ -3,10 +3,12 @@
   position: relative;
   display: flex;
   align-items: center;
-  height: 36px;
-  padding: 0 14px;
-  border-radius: 10px;
-  color: #5A534B;
+  flex-shrink: 0;
+  white-space: nowrap;
+  height: 32px;
+  padding: 0 13px;
+  border-radius: 9px;
+  color: #504941;
   font-size: 11.5px;
   font-weight: 500;
   letter-spacing: 0.01em;
@@ -17,18 +19,18 @@
   content: '';
   position: absolute;
   left: 50%;
-  bottom: 4px;
+  bottom: 3px;
   width: 3px;
   height: 3px;
   border-radius: 9999px;
-  background: #8C5E3C;
+  background: #9A5B36;
   transform: translateX(-50%) scale(0);
   transition: transform 0.25s ease;
 }
 
 .nav-link:hover {
-  color: #1A1816;
-  background-color: rgba(243, 234, 225, 0.45);
+  color: #1C1917;
+  background-color: rgba(221, 232, 225, 0.55);
 }
 
 .nav-link:hover::after {

@@ -1,28 +1,28 @@
 <!-- Projects section -->
 <section
   id="projects"
-  class="relative overflow-hidden px-5 py-16 sm:px-6 lg:px-10 lg:py-24"
+  class="relative overflow-hidden px-5 py-10 sm:px-6 lg:px-10 lg:py-14"
 >
   <div class="mx-auto max-w-7xl">
     <!-- Header -->
-    <div class="mb-10 flex flex-col justify-between gap-5 lg:flex-row lg:items-end">
+    <div class="mb-7 flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
       <div>
-        <div class="mb-4 flex items-center gap-3">
-          <span class="h-px w-8 bg-[#8C5E3C]/65"></span>
-          <span class="font-mono text-[10px] font-medium uppercase tracking-[0.28em] text-[#8C5E3C]">
+        <div class="mb-2.5 flex items-center gap-3">
+          <span class="h-[1.5px] w-8 bg-[#9A5B36]"></span>
+          <span class="font-mono text-[10px] font-medium uppercase tracking-[0.26em] text-[#9A5B36]">
             04 / Projects
           </span>
         </div>
 
         <h2
-          class="font-display text-4xl font-semibold leading-[0.98] tracking-[-0.04em] text-[#1A1816] md:text-5xl lg:text-6xl"
+          class="font-display text-4xl font-semibold leading-[1] tracking-[-0.04em] text-[#1C1917] md:text-5xl"
         >
           Selected
-          <span class="editorial-accent text-[1.12em]">work</span><span class="text-[#8C5E3C]">.</span>
+          <span class="editorial-accent text-[1.1em]">work</span><span class="text-[#9A5B36]">.</span>
         </h2>
       </div>
 
-      <p class="max-w-md text-sm leading-7 text-[#5A534B]">
+      <p class="max-w-md text-sm leading-6 text-[#504941]">
         A selection of enterprise platforms, configurable systems and mobile applications built
         around real-world problems.
       </p>
@@ -36,45 +36,45 @@
       >
         @for (project of projects; track project.number) {
           <article
-            class="project-card surface-card surface-card-hover group relative flex w-[calc((100%-2rem)/3)] min-w-[calc((100%-2rem)/3)] flex-col rounded-[1.75rem] p-5 hover:-translate-y-1 md:p-6"
+            class="project-card surface-card surface-card-hover group relative flex w-[calc((100%-2rem)/3)] min-w-[calc((100%-2rem)/3)] flex-col rounded-[1.5rem] p-5 hover:-translate-y-1"
           >
             <!-- Soft architectural UI miniature -->
             <div
-              class="relative h-48 overflow-hidden rounded-2xl border border-[#1A1816]/[0.07] bg-[#F2EDE4]"
+              class="relative h-44 overflow-hidden rounded-xl border border-[#1C1917]/[0.08] bg-[#E8E0D2]"
             >
               @if (project.visual === 'qms') {
-                <div class="absolute inset-4 rounded-xl border border-[#1A1816]/[0.08] bg-white shadow-[0_8px_24px_-14px_rgba(44,34,26,0.16)]">
+                <div class="absolute inset-3.5 rounded-lg border border-[#1C1917]/[0.09] bg-[#FCFBF7] shadow-[0_8px_22px_-14px_rgba(44,34,26,0.2)]">
                   <div
-                    class="flex h-7 items-center justify-between border-b border-[#1A1816]/[0.06] px-3"
+                    class="flex h-6 items-center justify-between border-b border-[#1C1917]/[0.06] bg-[#243E34] px-3 rounded-t-[7px]"
                   >
-                    <span class="font-mono text-[8px] font-medium text-[#5A534B]">QMS</span>
-                    <span class="h-1.5 w-8 rounded-full bg-[#E5DFD5]"></span>
+                    <span class="font-mono text-[7px] font-medium text-[#FCFBF7]/90">QMS</span>
+                    <span class="h-1.5 w-7 rounded-full bg-white/25"></span>
                   </div>
 
-                  <div class="grid h-[calc(100%-1.75rem)] grid-cols-[42px_1fr]">
-                    <div class="border-r border-[#1A1816]/[0.06] bg-[#FAF8F4] p-2">
-                      <div class="mb-3 h-4 w-4 rounded bg-[#8C5E3C]/20"></div>
-                      <div class="space-y-2">
-                        <span class="block h-1 rounded bg-[#D8CFC3]"></span>
-                        <span class="block h-1 rounded bg-[#EAE4DA]"></span>
-                        <span class="block h-1 rounded bg-[#EAE4DA]"></span>
-                        <span class="block h-1 rounded bg-[#EAE4DA]"></span>
+                  <div class="grid h-[calc(100%-1.5rem)] grid-cols-[40px_1fr]">
+                    <div class="border-r border-[#1C1917]/[0.06] bg-[#F3EDE3] p-2">
+                      <div class="mb-2.5 h-3.5 w-3.5 rounded bg-[#9A5B36]/35"></div>
+                      <div class="space-y-1.5">
+                        <span class="block h-1 rounded bg-[#C9BFAF]"></span>
+                        <span class="block h-1 rounded bg-[#DDD5C7]"></span>
+                        <span class="block h-1 rounded bg-[#DDD5C7]"></span>
+                        <span class="block h-1 rounded bg-[#DDD5C7]"></span>
                       </div>
                     </div>
 
-                    <div class="p-3">
-                      <span class="mb-3 block h-1.5 w-16 rounded bg-[#CFC6B8]"></span>
+                    <div class="p-2.5">
+                      <span class="mb-2.5 block h-1.5 w-14 rounded bg-[#C9BFAF]"></span>
 
-                      <div class="grid grid-cols-3 gap-2">
-                        <span class="h-10 rounded-md border border-[#1A1816]/[0.06] bg-[#FAF8F4]"></span>
-                        <span class="h-10 rounded-md border border-[#8C5E3C]/20 bg-[#F3EAE1]/60"></span>
-                        <span class="h-10 rounded-md border border-[#1A1816]/[0.06] bg-[#FAF8F4]"></span>
+                      <div class="grid grid-cols-3 gap-1.5">
+                        <span class="h-9 rounded border border-[#2F5143]/15 bg-[#DDE8E1]/65"></span>
+                        <span class="h-9 rounded border border-[#9A5B36]/20 bg-[#F2E2D5]/75"></span>
+                        <span class="h-9 rounded border border-[#1C1917]/[0.06] bg-[#F3EDE3]"></span>
                       </div>
 
-                      <div class="mt-3 space-y-2">
-                        <span class="block h-1 rounded bg-[#E5DFD5]"></span>
-                        <span class="block h-1 w-3/4 rounded bg-[#ECE7DE]"></span>
-                        <span class="block h-1 w-1/2 rounded bg-[#ECE7DE]"></span>
+                      <div class="mt-2.5 space-y-1.5">
+                        <span class="block h-1 rounded bg-[#DDD5C7]"></span>
+                        <span class="block h-1 w-3/4 rounded bg-[#E7E0D4]"></span>
+                        <span class="block h-1 w-1/2 rounded bg-[#E7E0D4]"></span>
                       </div>
                     </div>
                   </div>
@@ -82,53 +82,53 @@
               }
 
               @if (project.visual === 'lowcode') {
-                <div class="absolute inset-4 rounded-xl border border-[#1A1816]/[0.08] bg-white shadow-[0_8px_24px_-14px_rgba(44,34,26,0.16)]">
-                  <div class="flex h-7 items-center border-b border-[#1A1816]/[0.06] px-3">
-                    <span class="font-mono text-[8px] font-medium text-[#5A534B]">Form Builder</span>
+                <div class="absolute inset-3.5 rounded-lg border border-[#1C1917]/[0.09] bg-[#FCFBF7] shadow-[0_8px_22px_-14px_rgba(44,34,26,0.2)]">
+                  <div class="flex h-6 items-center border-b border-[#1C1917]/[0.06] bg-[#F3EDE3] px-3 rounded-t-[7px]">
+                    <span class="font-mono text-[7px] font-medium text-[#504941]">Form Builder</span>
                   </div>
 
-                  <div class="grid grid-cols-[44px_1fr] gap-2.5 p-3">
-                    <div class="space-y-2">
-                      <span class="block h-4 rounded bg-[#436153]/18"></span>
-                      <span class="block h-1 rounded bg-[#D8CFC3]"></span>
-                      <span class="block h-1 rounded bg-[#EAE4DA]"></span>
-                      <span class="block h-1 rounded bg-[#EAE4DA]"></span>
+                  <div class="grid grid-cols-[42px_1fr] gap-2 p-2.5">
+                    <div class="space-y-1.5">
+                      <span class="block h-3.5 rounded bg-[#2F5143]/25"></span>
+                      <span class="block h-1 rounded bg-[#C9BFAF]"></span>
+                      <span class="block h-1 rounded bg-[#DDD5C7]"></span>
+                      <span class="block h-1 rounded bg-[#DDD5C7]"></span>
                     </div>
 
                     <div class="grid grid-cols-2 gap-2">
-                      <span class="h-[88px] rounded-lg border border-[#1A1816]/[0.06] bg-[#FAF8F4]"></span>
-                      <span class="h-[88px] rounded-lg border border-[#8C5E3C]/25 bg-[#F3EAE1]/65"></span>
+                      <span class="h-[82px] rounded-md border border-[#2F5143]/20 bg-[#DDE8E1]/60"></span>
+                      <span class="h-[82px] rounded-md border border-[#9A5B36]/25 bg-[#F2E2D5]/70"></span>
                     </div>
                   </div>
                 </div>
               }
 
               @if (project.visual === 'logistics') {
-                <div class="absolute inset-4 rounded-xl border border-[#1A1816]/[0.08] bg-white p-3 shadow-[0_8px_24px_-14px_rgba(44,34,26,0.16)]">
-                  <div class="mb-2.5 flex items-center justify-between">
-                    <span class="font-mono text-[8px] font-medium text-[#5A534B]">Transport</span>
-                    <span class="h-1.5 w-7 rounded-full bg-[#E5DFD5]"></span>
+                <div class="absolute inset-3.5 rounded-lg border border-[#1C1917]/[0.09] bg-[#FCFBF7] p-2.5 shadow-[0_8px_22px_-14px_rgba(44,34,26,0.2)]">
+                  <div class="mb-2 flex items-center justify-between">
+                    <span class="font-mono text-[7px] font-medium text-[#504941]">Transport</span>
+                    <span class="h-1.5 w-6 rounded-full bg-[#2F5143]/30"></span>
                   </div>
 
                   <div
-                    class="relative h-[94px] overflow-hidden rounded-lg border border-[#1A1816]/[0.06] bg-[#FAF8F4]"
+                    class="relative h-[88px] overflow-hidden rounded-md border border-[#1C1917]/[0.07] bg-[#F3EDE3]"
                   >
                     <div
-                      class="absolute inset-0 opacity-60 [background-image:linear-gradient(30deg,transparent_48%,rgba(26,24,22,.05)_49%,transparent_50%)] [background-size:28px_28px]"
+                      class="absolute inset-0 opacity-65 [background-image:linear-gradient(30deg,transparent_48%,rgba(28,25,23,.06)_49%,transparent_50%)] [background-size:26px_26px]"
                     ></div>
 
                     <div
-                      class="absolute left-[20%] top-[55%] h-[1.5px] w-[60%] rotate-[-15deg] bg-gradient-to-r from-[#8C5E3C]/30 via-[#8C5E3C] to-[#436153]"
+                      class="absolute left-[18%] top-[56%] h-[2px] w-[64%] rotate-[-14deg] bg-gradient-to-r from-[#9A5B36] via-[#B37D4C] to-[#2F5143]"
                     ></div>
 
                     <span
-                      class="absolute left-[18%] top-[60%] h-2 w-2 rounded-full border border-white bg-[#8C5E3C] shadow-sm"
+                      class="absolute left-[16%] top-[61%] h-2.5 w-2.5 rounded-full border-2 border-[#FCFBF7] bg-[#9A5B36] shadow-sm"
                     ></span>
                     <span
-                      class="absolute left-[48%] top-[47%] h-2 w-2 rounded-full border border-white bg-[#436153] shadow-sm"
+                      class="absolute left-[48%] top-[47%] h-2.5 w-2.5 rounded-full border-2 border-[#FCFBF7] bg-[#2F5143] shadow-sm"
                     ></span>
                     <span
-                      class="absolute right-[18%] top-[34%] h-2 w-2 rounded-full border border-white bg-[#8C5E3C] shadow-sm"
+                      class="absolute right-[16%] top-[33%] h-2.5 w-2.5 rounded-full border-2 border-[#FCFBF7] bg-[#9A5B36] shadow-sm"
                     ></span>
                   </div>
                 </div>
@@ -137,31 +137,31 @@
               @if (project.visual === 'reminder') {
                 <div class="flex h-full items-center justify-center">
                   <div
-                    class="relative h-40 w-28 rounded-[1.35rem] border border-[#1A1816]/[0.1] bg-white p-4 shadow-[0_14px_30px_-16px_rgba(44,34,26,0.22)] transition duration-500 group-hover:-translate-y-1"
+                    class="relative h-36 w-26 rounded-[1.2rem] border border-[#1C1917]/[0.12] bg-[#FCFBF7] p-3.5 shadow-[0_14px_28px_-14px_rgba(31,54,45,0.28)] transition duration-500 group-hover:-translate-y-1"
                   >
                     <span
-                      class="absolute left-1/2 top-2 h-1 w-7 -translate-x-1/2 rounded-full bg-[#E5DFD5]"
+                      class="absolute left-1/2 top-2 h-1 w-6 -translate-x-1/2 rounded-full bg-[#D8CFC3]"
                     ></span>
 
                     <div class="mt-2 flex items-center justify-between">
-                      <span class="font-mono text-[8px] font-medium text-[#5A534B]">Tasks</span>
-                      <span class="text-xs font-medium text-[#8C5E3C]">+</span>
+                      <span class="font-mono text-[7px] font-medium text-[#2F5143]">Tasks</span>
+                      <span class="text-xs font-semibold text-[#9A5B36]">+</span>
                     </div>
 
-                    <div class="mt-4 space-y-2">
-                      <div class="flex items-center gap-2 rounded-md border border-[#1A1816]/[0.06] bg-[#FAF8F4] p-1.5">
-                        <span class="h-1.5 w-1.5 rounded-full bg-[#436153]"></span>
-                        <span class="h-1 w-10 rounded bg-[#D8CFC3]"></span>
+                    <div class="mt-3 space-y-1.5">
+                      <div class="flex items-center gap-1.5 rounded border border-[#2F5143]/15 bg-[#DDE8E1]/65 p-1.5">
+                        <span class="h-1.5 w-1.5 rounded-full bg-[#2F5143]"></span>
+                        <span class="h-1 w-9 rounded bg-[#2F5143]/30"></span>
                       </div>
 
-                      <div class="flex items-center gap-2 rounded-md border border-[#1A1816]/[0.06] bg-[#FAF8F4] p-1.5">
-                        <span class="h-1.5 w-1.5 rounded-full border border-[#8C5E3C]/60"></span>
-                        <span class="h-1 w-9 rounded bg-[#E5DFD5]"></span>
+                      <div class="flex items-center gap-1.5 rounded border border-[#1C1917]/[0.06] bg-[#F3EDE3] p-1.5">
+                        <span class="h-1.5 w-1.5 rounded-full border border-[#9A5B36]"></span>
+                        <span class="h-1 w-8 rounded bg-[#C9BFAF]"></span>
                       </div>
 
-                      <div class="flex items-center gap-2 rounded-md border border-[#1A1816]/[0.06] bg-[#FAF8F4] p-1.5">
-                        <span class="h-1.5 w-1.5 rounded-full border border-[#8C5E3C]/60"></span>
-                        <span class="h-1 w-8 rounded bg-[#E5DFD5]"></span>
+                      <div class="flex items-center gap-1.5 rounded border border-[#1C1917]/[0.06] bg-[#F3EDE3] p-1.5">
+                        <span class="h-1.5 w-1.5 rounded-full border border-[#9A5B36]"></span>
+                        <span class="h-1 w-7 rounded bg-[#C9BFAF]"></span>
                       </div>
                     </div>
                   </div>
@@ -169,41 +169,41 @@
               }
 
               @if (project.visual === 'portfolio') {
-                <div class="flex h-full items-center justify-center p-4">
+                <div class="flex h-full items-center justify-center p-3.5">
                   <div
-                    class="relative h-full w-full overflow-hidden rounded-xl border border-[#1A1816]/[0.08] bg-white shadow-[0_8px_24px_-14px_rgba(44,34,26,0.16)]"
+                    class="relative h-full w-full overflow-hidden rounded-lg border border-[#1C1917]/[0.09] bg-[#FCFBF7] shadow-[0_8px_22px_-14px_rgba(44,34,26,0.2)]"
                   >
                     <div
-                      class="flex h-7 items-center justify-between border-b border-[#1A1816]/[0.06] px-3"
+                      class="flex h-6 items-center justify-between border-b border-[#1C1917]/[0.06] bg-[#243E34] px-3"
                     >
-                      <span class="font-mono text-[8px] font-medium text-[#5A534B]">Portfolio</span>
+                      <span class="font-mono text-[7px] font-medium text-[#FCFBF7]/90">Portfolio</span>
                       <span class="flex gap-1">
-                        <span class="h-1.5 w-1.5 rounded-full bg-[#8C5E3C]/70"></span>
-                        <span class="h-1.5 w-1.5 rounded-full bg-[#436153]/60"></span>
+                        <span class="h-1.5 w-1.5 rounded-full bg-[#D9A782]"></span>
+                        <span class="h-1.5 w-1.5 rounded-full bg-[#8EB29E]"></span>
                       </span>
                     </div>
 
-                    <div class="grid h-[calc(100%-1.75rem)] grid-cols-[62px_1fr]">
-                      <div class="border-r border-[#1A1816]/[0.06] bg-[#FAF8F4] p-2">
-                        <div class="mb-3 h-3 w-3 rounded bg-[#8C5E3C]/30"></div>
-                        <div class="space-y-2">
-                          <span class="block h-1 rounded bg-[#D8CFC3]"></span>
-                          <span class="block h-1 rounded bg-[#EAE4DA]"></span>
-                          <span class="block h-1 rounded bg-[#EAE4DA]"></span>
+                    <div class="grid h-[calc(100%-1.5rem)] grid-cols-[56px_1fr]">
+                      <div class="border-r border-[#1C1917]/[0.06] bg-[#F3EDE3] p-2">
+                        <div class="mb-2.5 h-3 w-3 rounded bg-[#9A5B36]/35"></div>
+                        <div class="space-y-1.5">
+                          <span class="block h-1 rounded bg-[#C9BFAF]"></span>
+                          <span class="block h-1 rounded bg-[#DDD5C7]"></span>
+                          <span class="block h-1 rounded bg-[#DDD5C7]"></span>
                         </div>
                       </div>
 
-                      <div class="relative overflow-hidden p-3.5">
+                      <div class="relative overflow-hidden p-3">
                         <div
-                          class="absolute right-3 top-3 h-12 w-12 rounded-full bg-[#D4B89A]/35 blur-lg"
+                          class="absolute right-3 top-2 h-10 w-10 rounded-full bg-[#D2A37E]/40 blur-lg"
                         ></div>
 
-                        <span class="block h-2 w-20 rounded bg-[#1A1816]/18"></span>
-                        <span class="mt-2 block h-1.5 w-32 rounded bg-[#E5DFD5]"></span>
+                        <span class="block h-2 w-18 rounded bg-[#1C1917]/20"></span>
+                        <span class="mt-1.5 block h-1.5 w-28 rounded bg-[#D8CFC3]"></span>
 
-                        <div class="mt-5 flex gap-2">
-                          <span class="h-12 flex-1 rounded-md border border-[#1A1816]/[0.06] bg-[#FAF8F4]"></span>
-                          <span class="h-12 flex-1 rounded-md border border-[#8C5E3C]/20 bg-[#F3EAE1]/60"></span>
+                        <div class="mt-4 flex gap-2">
+                          <span class="h-11 flex-1 rounded border border-[#2F5143]/15 bg-[#DDE8E1]/65"></span>
+                          <span class="h-11 flex-1 rounded border border-[#9A5B36]/20 bg-[#F2E2D5]/75"></span>
                         </div>
                       </div>
                     </div>
@@ -212,39 +212,41 @@
               }
 
               <span
-                class="absolute bottom-2.5 left-3 font-mono text-[8px] font-medium uppercase tracking-[0.22em] text-[#787066]"
+                class="absolute bottom-2 left-3 font-mono text-[8px] font-semibold uppercase tracking-[0.2em] text-[#504941]"
               >
                 {{ project.shortTitle }}
               </span>
             </div>
 
             <!-- Card details -->
-            <div class="mt-5 flex flex-1 flex-col">
+            <div class="mt-4 flex flex-1 flex-col">
               <div class="flex items-center justify-between">
-                <span class="font-mono text-[9px] font-medium uppercase tracking-[0.2em] text-[#8C5E3C]">
+                <span class="font-mono text-[9px] font-semibold uppercase tracking-[0.18em] text-[#9A5B36]">
                   {{ project.category }}
                 </span>
 
-                <span class="font-mono text-[9px] text-[#787066]">
-                  {{ project.year }}
-                </span>
+                @if (project.year) {
+                  <span class="rounded-full bg-[#DDE8E1] px-2 py-0.5 font-mono text-[9px] font-medium text-[#244034]">
+                    {{ project.year }}
+                  </span>
+                }
               </div>
 
               <h3
-                class="mt-2 font-display text-xl font-semibold leading-snug tracking-[-0.025em] text-[#1A1816] md:text-[22px]"
+                class="mt-1.5 font-display text-lg font-semibold leading-snug tracking-[-0.025em] text-[#1C1917] md:text-[20px]"
               >
                 {{ project.title }}
               </h3>
 
-              <p class="mt-2.5 min-h-[48px] text-[13px] leading-5 text-[#5A534B]">
+              <p class="mt-2 text-[12.5px] leading-5 text-[#504941]">
                 {{ project.description }}
               </p>
 
               <!-- Technologies -->
-              <div class="mb-6 mt-5 flex flex-wrap gap-1.5">
+              <div class="mb-4 mt-4 flex flex-wrap gap-1.5">
                 @for (technology of project.technologies; track technology.name) {
                   <span
-                    class="inline-flex items-center gap-1.5 rounded-full border border-[#1A1816]/[0.08] bg-[#F7F5F0]/85 px-2.5 py-1 font-mono text-[9px] text-[#3A3530]"
+                    class="inline-flex items-center gap-1.5 rounded-full border border-[#1C1917]/[0.08] bg-[#F5EFE5] px-2.5 py-0.5 font-mono text-[9px] font-medium text-[#3A3530]"
                   >
                     <span class="h-1 w-1 rounded-full" [class]="technology.dot"></span>
                     {{ technology.name }}
@@ -253,15 +255,15 @@
               </div>
 
               <!-- Footer link -->
-              <div class="mt-auto flex items-center justify-between border-t border-[#1A1816]/[0.07] pt-4">
+              <div class="mt-auto flex items-center justify-between border-t border-[#1C1917]/[0.08] pt-3.5">
                 <button
                   type="button"
                   data-cursor="button"
                   (click)="openProject(project)"
-                  class="inline-flex items-center gap-1.5 text-xs font-medium text-[#1A1816] transition hover:text-[#8C5E3C]"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-[#2F5143] px-3.5 py-1.5 text-[11px] font-medium text-[#FCFBF7] transition hover:bg-[#9A5B36]"
                 >
                   View Details
-                  <span class="text-[#8C5E3C] transition-transform duration-300 group-hover:translate-x-0.5">→</span>
+                  <span>→</span>
                 </button>
 
                 @if (project.liveUrl) {
@@ -270,7 +272,7 @@
                     target="_blank"
                     rel="noreferrer"
                     data-cursor="button"
-                    class="flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#8C5E3C] transition hover:text-[#1A1816]"
+                    class="flex items-center gap-1 font-mono text-[10px] font-medium uppercase tracking-[0.14em] text-[#2F5143] transition hover:text-[#9A5B36]"
                   >
                     Live
                     <span>↗</span>
@@ -284,7 +286,7 @@
     </div>
 
     <!-- Slider controls -->
-    <div class="mt-8 flex items-center justify-between">
+    <div class="mt-5 flex items-center justify-between">
       <div class="flex items-center gap-2">
         @for (project of projects; track project.number; let i = $index) {
           <button
@@ -293,7 +295,7 @@
             [attr.aria-label]="'Show project ' + project.number"
             (click)="selectProject(i)"
             class="h-1.5 rounded-full transition-all duration-400"
-            [class]="i === activeIndex ? 'w-7 bg-[#8C5E3C]' : 'w-2 bg-[#1A1816]/15'"
+            [class]="i === activeIndex ? 'w-7 bg-[#2F5143]' : 'w-2 bg-[#1C1917]/20'"
           ></button>
         }
       </div>
@@ -304,7 +306,7 @@
           data-cursor="button"
           (click)="previousProject()"
           aria-label="Previous project"
-          class="flex h-10 w-10 items-center justify-center rounded-full border border-[#1A1816]/[0.1] bg-white/75 text-sm text-[#5A534B] backdrop-blur-md transition hover:border-[#8C5E3C]/35 hover:bg-white hover:text-[#1A1816]"
+          class="flex h-9 w-9 items-center justify-center rounded-full border border-[#1C1917]/[0.12] bg-[#FCFBF7] text-sm text-[#504941] transition hover:border-[#2F5143] hover:bg-[#2F5143] hover:text-[#FCFBF7]"
         >
           ←
         </button>
@@ -314,7 +316,7 @@
           data-cursor="button"
           (click)="nextProject()"
           aria-label="Next project"
-          class="flex h-10 w-10 items-center justify-center rounded-full border border-[#1A1816]/[0.1] bg-white/75 text-sm text-[#5A534B] backdrop-blur-md transition hover:border-[#8C5E3C]/35 hover:bg-white hover:text-[#1A1816]"
+          class="flex h-9 w-9 items-center justify-center rounded-full border border-[#1C1917]/[0.12] bg-[#FCFBF7] text-sm text-[#504941] transition hover:border-[#2F5143] hover:bg-[#2F5143] hover:text-[#FCFBF7]"
         >
           →
         </button>
@@ -326,79 +328,76 @@
 <!-- Project detail modal -->
 @if (selectedProject) {
   <div
-    class="fixed inset-0 z-[100] flex items-center justify-center bg-[#1A1816]/35 p-4 backdrop-blur-md"
+    class="fixed inset-0 z-[100] flex items-center justify-center bg-[#1C1917]/45 p-4 backdrop-blur-md"
     (click)="closeProject()"
   >
     <div
-      class="relative max-h-[90vh] w-full max-w-4xl overflow-y-auto rounded-[1.75rem] border border-[#1A1816]/[0.08] bg-[#FCFBF8] shadow-[0_32px_80px_-24px_rgba(26,24,22,0.32)]"
+      class="relative max-h-[90vh] w-full max-w-4xl overflow-hidden rounded-[1.75rem] border border-[#1C1917]/[0.1] bg-[#FCFBF7] shadow-[0_32px_80px_-24px_rgba(28,25,23,0.4)]"
       (click)="$event.stopPropagation()"
     >
-      <div class="p-6 sm:p-8 lg:p-10">
-        <div class="flex items-start justify-between gap-5">
-          <div>
-            <div class="mb-4 flex items-center gap-3">
-              <span class="font-mono text-xs font-medium text-[#8C5E3C]">
-                {{ selectedProject.number }}
-              </span>
-
-              <span class="h-px w-7 bg-[#1A1816]/15"></span>
-
-              <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-[#787066]">
-                {{ selectedProject.category }}
-              </span>
-            </div>
-
-            <h3
-              class="font-display text-3xl font-semibold leading-tight tracking-[-0.035em] text-[#1A1816] md:text-5xl"
-            >
-              {{ selectedProject.title }}
-            </h3>
-
-            @if (selectedProject.year) {
-              <p class="mt-2 font-mono text-[10px] uppercase tracking-[0.2em] text-[#787066]">
-                {{ selectedProject.year }}
-              </p>
-            }
-          </div>
-
-          <button
-            type="button"
-            data-cursor="button"
-            (click)="closeProject()"
-            aria-label="Close"
-            class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#1A1816]/[0.1] bg-white text-lg text-[#5A534B] transition hover:rotate-90 hover:border-[#8C5E3C]/35 hover:text-[#1A1816]"
-          >
-            ×
-          </button>
+      <!-- Forest Sage top bar -->
+      <div class="flex items-center justify-between bg-[#243E34] px-6 py-4 text-[#FCFBF7] sm:px-8">
+        <div class="flex items-center gap-3">
+          <span class="font-mono text-xs font-medium text-[#E5B896]">
+            {{ selectedProject.number }}
+          </span>
+          <span class="h-px w-6 bg-white/25"></span>
+          <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-[#DCE6DF]">
+            {{ selectedProject.category }}
+          </span>
         </div>
 
+        <button
+          type="button"
+          data-cursor="button"
+          (click)="closeProject()"
+          aria-label="Close"
+          class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-white/20 text-lg text-[#FCFBF7] transition hover:rotate-90 hover:bg-[#9A5B36] hover:border-[#9A5B36]"
+        >
+          ×
+        </button>
+      </div>
+
+      <div class="max-h-[calc(90vh-4rem)] overflow-y-auto p-6 sm:p-8 lg:p-10">
+        <h3
+          class="font-display text-3xl font-semibold leading-tight tracking-[-0.035em] text-[#1C1917] md:text-4xl"
+        >
+          {{ selectedProject.title }}
+        </h3>
+
+        @if (selectedProject.year) {
+          <p class="mt-1.5 font-mono text-[10px] uppercase tracking-[0.2em] text-[#6F665C]">
+            {{ selectedProject.year }}
+          </p>
+        }
+
         <!-- Overview -->
-        <div class="mt-9 grid gap-5 border-t border-[#1A1816]/[0.08] pt-7 lg:grid-cols-[180px_1fr]">
+        <div class="mt-7 grid gap-4 border-t border-[#1C1917]/[0.08] pt-6 lg:grid-cols-[160px_1fr]">
           <div>
-            <span class="font-mono text-[10px] font-medium uppercase tracking-[0.2em] text-[#8C5E3C]">
+            <span class="font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-[#9A5B36]">
               01 / Overview
             </span>
           </div>
 
-          <p class="text-[15px] leading-7 text-[#5A534B]">
+          <p class="text-[14.5px] leading-7 text-[#504941]">
             {{ selectedProject.overview }}
           </p>
         </div>
 
         <!-- Features -->
-        <div class="mt-9 border-t border-[#1A1816]/[0.08] pt-7">
-          <span class="font-mono text-[10px] font-medium uppercase tracking-[0.2em] text-[#8C5E3C]">
+        <div class="mt-7 border-t border-[#1C1917]/[0.08] pt-6">
+          <span class="font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-[#9A5B36]">
             02 / Work & Features
           </span>
 
-          <div class="mt-6 grid gap-x-10 gap-y-4 md:grid-cols-2">
+          <div class="mt-5 grid gap-x-8 gap-y-3.5 md:grid-cols-2">
             @for (feature of selectedProject.features; track feature; let i = $index) {
               <div class="flex gap-3">
-                <span class="font-mono text-[10px] font-medium text-[#8C5E3C]/70">
+                <span class="font-mono text-[10px] font-semibold text-[#2F5143]">
                   {{ (i + 1).toString().padStart(2, '0') }}
                 </span>
 
-                <p class="text-[13px] leading-6 text-[#5A534B]">
+                <p class="text-[13px] leading-6 text-[#504941]">
                   {{ feature }}
                 </p>
               </div>
@@ -407,15 +406,15 @@
         </div>
 
         <!-- Technologies -->
-        <div class="mt-9 border-t border-[#1A1816]/[0.08] pt-7">
-          <span class="font-mono text-[10px] font-medium uppercase tracking-[0.2em] text-[#8C5E3C]">
+        <div class="mt-7 border-t border-[#1C1917]/[0.08] pt-6">
+          <span class="font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-[#9A5B36]">
             03 / Technologies
           </span>
 
-          <div class="mt-5 flex flex-wrap gap-2">
+          <div class="mt-4 flex flex-wrap gap-2">
             @for (technology of selectedProject.technologies; track technology.name) {
               <span
-                class="inline-flex items-center gap-2 rounded-full border border-[#1A1816]/[0.08] bg-[#F7F5F0] px-3.5 py-1.5 font-mono text-[10px] text-[#3A3530]"
+                class="inline-flex items-center gap-2 rounded-full border border-[#1C1917]/[0.09] bg-[#F5EFE5] px-3.5 py-1.5 font-mono text-[10px] font-medium text-[#2E2925]"
               >
                 <span class="h-1.5 w-1.5 rounded-full" [class]="technology.dot"></span>
                 {{ technology.name }}
@@ -426,9 +425,9 @@
 
         <!-- Footer -->
         <div
-          class="mt-9 flex flex-wrap items-center justify-between gap-3 border-t border-[#1A1816]/[0.08] pt-5"
+          class="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-[#1C1917]/[0.08] pt-5"
         >
-          <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-[#787066]">
+          <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-[#6F665C]">
             {{ selectedProject.shortTitle }} / {{ selectedProject.number }}
           </span>
 
@@ -439,7 +438,7 @@
                 target="_blank"
                 rel="noreferrer"
                 data-cursor="button"
-                class="rounded-full bg-[#1A1816] px-5 py-2 text-[10px] font-medium uppercase tracking-[0.14em] text-[#FBF9F6] transition hover:bg-[#8C5E3C]"
+                class="rounded-full bg-[#2F5143] px-5 py-2 text-[10px] font-medium uppercase tracking-[0.14em] text-[#FCFBF7] transition hover:bg-[#9A5B36]"
               >
                 View Live ↗
               </a>
@@ -449,7 +448,7 @@
               type="button"
               data-cursor="button"
               (click)="closeProject()"
-              class="rounded-full border border-[#1A1816]/[0.12] bg-white px-5 py-2 text-[10px] font-medium uppercase tracking-[0.14em] text-[#5A534B] transition hover:border-[#8C5E3C]/35 hover:text-[#1A1816]"
+              class="rounded-full border border-[#1C1917]/[0.14] bg-[#F5EFE5] px-5 py-2 text-[10px] font-medium uppercase tracking-[0.14em] text-[#3A3530] transition hover:bg-[#1C1917] hover:text-[#FCFBF7]"
             >
               Close
             </button>

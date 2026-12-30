@@ -15,15 +15,15 @@ export class Skills {
       title: 'Frontend',
       description: 'Building responsive and intuitive interfaces.',
       icon: '</>',
-      iconClass: 'text-[#8C5E3C] bg-[#F3EAE1] border-[#E4D5C6]',
+      iconClass: 'text-[#7E4829] bg-[#F2E2D5] border-[#DFC6B1]',
       items: [
-        { name: 'Angular', color: 'bg-[#8C5E3C]' },
-        { name: 'React.js', color: 'bg-[#436153]' },
-        { name: 'React Native', color: 'bg-[#7A543E]' },
-        { name: 'TypeScript', color: 'bg-[#5A534B]' },
-        { name: 'JavaScript', color: 'bg-[#A67C52]' },
-        { name: 'HTML / CSS', color: 'bg-[#94765C]' },
-        { name: 'Tailwind CSS', color: 'bg-[#436153]' }
+        { name: 'Angular', color: 'bg-[#9A5B36]' },
+        { name: 'React.js', color: 'bg-[#2F5143]' },
+        { name: 'React Native', color: 'bg-[#7E4829]' },
+        { name: 'TypeScript', color: 'bg-[#504941]' },
+        { name: 'JavaScript', color: 'bg-[#B37D4C]' },
+        { name: 'HTML / CSS', color: 'bg-[#9A5B36]' },
+        { name: 'Tailwind CSS', color: 'bg-[#2F5143]' }
       ]
     },
     {
@@ -31,14 +31,14 @@ export class Skills {
       title: 'Backend & APIs',
       description: 'Designing scalable backend systems and APIs.',
       icon: '⌘',
-      iconClass: 'text-[#436153] bg-[#E6EFE9] border-[#CEDFD4]',
+      iconClass: 'text-[#244034] bg-[#DDE8E1] border-[#BED0C5]',
       items: [
-        { name: 'PHP', color: 'bg-[#5A534B]' },
-        { name: 'Laravel', color: 'bg-[#8C5E3C]' },
-        { name: 'REST APIs', color: 'bg-[#436153]' },
-        { name: 'Microservices', color: 'bg-[#7A543E]' },
-        { name: 'JWT Authentication', color: 'bg-[#A67C52]' },
-        { name: 'API Integration', color: 'bg-[#6E675E]' }
+        { name: 'PHP', color: 'bg-[#504941]' },
+        { name: 'Laravel', color: 'bg-[#9A5B36]' },
+        { name: 'REST APIs', color: 'bg-[#2F5143]' },
+        { name: 'Microservices', color: 'bg-[#7E4829]' },
+        { name: 'JWT Authentication', color: 'bg-[#B37D4C]' },
+        { name: 'API Integration', color: 'bg-[#2F5143]' }
       ]
     },
     {
@@ -46,12 +46,12 @@ export class Skills {
       title: 'Database & Architecture',
       description: 'Structuring reliable data and application architecture.',
       icon: '◉',
-      iconClass: 'text-[#6E5338] bg-[#F2ECE2] border-[#E0D5C5]',
+      iconClass: 'text-[#7E4829] bg-[#EFE3D2] border-[#DCC8B0]',
       items: [
-        { name: 'MySQL', color: 'bg-[#A67C52]' },
-        { name: 'Database Design', color: 'bg-[#5A534B]' },
-        { name: 'RBAC', color: 'bg-[#8C5E3C]' },
-        { name: 'Queue Jobs', color: 'bg-[#436153]' }
+        { name: 'MySQL', color: 'bg-[#B37D4C]' },
+        { name: 'Database Design', color: 'bg-[#504941]' },
+        { name: 'RBAC', color: 'bg-[#9A5B36]' },
+        { name: 'Queue Jobs', color: 'bg-[#2F5143]' }
       ]
     },
     {
@@ -59,12 +59,12 @@ export class Skills {
       title: 'Tools & Practices',
       description: 'Tools that keep development structured and reliable.',
       icon: '⌁',
-      iconClass: 'text-[#4A433C] bg-[#EFEBE5] border-[#DCD4C9]',
+      iconClass: 'text-[#244034] bg-[#E2EAE4] border-[#C5D5CA]',
       items: [
-        { name: 'Git', color: 'bg-[#8C5E3C]' },
-        { name: 'GitHub', color: 'bg-[#1A1816]' },
-        { name: 'Postman', color: 'bg-[#A67C52]' },
-        { name: 'Jira', color: 'bg-[#5A534B]' }
+        { name: 'Git', color: 'bg-[#9A5B36]' },
+        { name: 'GitHub', color: 'bg-[#1C1917]' },
+        { name: 'Postman', color: 'bg-[#B37D4C]' },
+        { name: 'Jira', color: 'bg-[#2F5143]' }
       ]
     }
   ];

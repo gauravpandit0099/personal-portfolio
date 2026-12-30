@@ -1,121 +1,114 @@
 <!-- Experience section -->
-<section id="experience" class="relative overflow-hidden px-5 py-16 sm:px-6 lg:px-10 lg:py-24">
+<section
+  id="experience"
+  class="section-band-sage relative overflow-hidden px-5 py-10 sm:px-6 lg:px-10 lg:py-14"
+>
   <div class="mx-auto max-w-7xl">
     <!-- Heading -->
-    <div class="mb-14">
-      <div class="mb-4 flex items-center gap-3">
-        <span class="h-px w-8 bg-[#8C5E3C]/65"></span>
-        <span class="font-mono text-[10px] font-medium uppercase tracking-[0.28em] text-[#8C5E3C]">
-          03 / Experience
-        </span>
-      </div>
+    <div class="mb-8 flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+      <div>
+        <div class="mb-2.5 flex items-center gap-3">
+          <span class="h-[1.5px] w-8 bg-[#9A5B36]"></span>
+          <span class="font-mono text-[10px] font-medium uppercase tracking-[0.26em] text-[#9A5B36]">
+            03 / Experience
+          </span>
+        </div>
 
-      <div class="flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
         <h2
-          class="max-w-3xl font-display text-4xl font-semibold leading-[0.98] tracking-[-0.04em] text-[#1A1816] md:text-5xl lg:text-6xl"
+          class="font-display text-4xl font-semibold leading-[1] tracking-[-0.04em] text-[#1C1917] md:text-5xl"
         >
           Where ideas
-          <span class="editorial-accent block text-[1.12em]">became real</span><span class="text-[#8C5E3C]">.</span>
+          <span class="editorial-accent text-[1.1em]">became real</span><span class="text-[#9A5B36]">.</span>
         </h2>
-
-        <p class="max-w-sm text-sm leading-7 text-[#5A534B]">
-          From building interfaces to architecting complete systems, every role has added another
-          layer to how I approach software.
-        </p>
       </div>
+
+      <p class="max-w-md text-sm leading-6 text-[#504941]">
+        From building interfaces to architecting complete systems, every role has added another
+        layer to how I approach software.
+      </p>
     </div>
 
     <!-- Experience timeline -->
     <div class="relative">
       <!-- Subtle vertical line -->
-      <div class="absolute left-[7px] top-0 hidden h-full w-px overflow-hidden bg-[#1A1816]/[0.1] md:block">
+      <div class="absolute left-[7px] top-0 hidden h-full w-px overflow-hidden bg-[#2F5143]/15 md:block">
         <div
-          class="experience-beam absolute left-0 top-0 h-28 w-px bg-gradient-to-b from-transparent via-[#8C5E3C]/60 to-transparent"
+          class="experience-beam absolute left-0 top-0 h-24 w-px bg-gradient-to-b from-transparent via-[#9A5B36]/75 to-transparent"
         ></div>
       </div>
 
-      <div class="space-y-12 md:space-y-14">
+      <div class="space-y-5">
         @for (experience of experiences; track experience.number; let i = $index) {
           <article
-            class="experience-entry group relative pl-0 md:pl-14"
-            [style.animation-delay]="i * 140 + 'ms'"
+            class="experience-entry group relative pl-0 md:pl-12"
+            [style.animation-delay]="i * 120 + 'ms'"
           >
             <!-- Timeline node -->
             <div class="absolute left-0 top-7 hidden h-4 w-4 items-center justify-center md:flex">
               <span
-                class="absolute h-4 w-4 rounded-full border border-[#8C5E3C]/35 bg-[#F7F5F0] transition duration-400 group-hover:scale-125 group-hover:border-[#8C5E3C]"
+                class="absolute h-4 w-4 rounded-full border border-[#2F5143]/40 bg-[#E6ECE7] transition duration-300 group-hover:scale-125 group-hover:border-[#9A5B36]"
               ></span>
               <span
-                class="h-1.5 w-1.5 rounded-full bg-[#8C5E3C] transition duration-400 group-hover:scale-110"
+                class="h-1.5 w-1.5 rounded-full bg-[#2F5143] transition duration-300 group-hover:bg-[#9A5B36]"
               ></span>
             </div>
 
             <!-- Experience card -->
-            <div class="surface-card surface-card-hover rounded-[1.75rem] p-6 sm:p-8 lg:p-10">
-              <div class="grid gap-6 lg:grid-cols-[170px_1fr] lg:gap-10">
+            <div class="surface-card surface-card-hover rounded-[1.5rem] p-6 sm:p-7">
+              <div class="grid gap-5 lg:grid-cols-[165px_1fr] lg:gap-8">
                 <!-- Index & Period -->
                 <div>
                   <span
-                    class="font-serif-editorial text-4xl leading-none text-[#1A1816]/20 transition duration-400 group-hover:text-[#8C5E3C]/55 md:text-5xl"
+                    class="font-serif-editorial text-4xl leading-none text-[#2F5143]/30 transition duration-300 group-hover:text-[#9A5B36]/70"
                   >
                     {{ experience.number }}
                   </span>
 
-                  <p class="mt-3 max-w-[150px] font-mono text-[10px] uppercase leading-5 tracking-[0.14em] text-[#787066]">
+                  <p class="mt-2 max-w-[155px] font-mono text-[10px] font-medium uppercase leading-5 tracking-[0.12em] text-[#6F665C]">
                     {{ experience.period }}
                   </p>
                 </div>
 
                 <!-- Content -->
                 <div>
-                  <div class="flex flex-col justify-between gap-4 sm:flex-row sm:items-start">
+                  <div class="flex flex-col justify-between gap-3 sm:flex-row sm:items-start">
                     <div>
-                      <p class="mb-2 font-mono text-[10px] font-medium uppercase tracking-[0.22em] text-[#8C5E3C]">
+                      <p class="mb-1.5 font-mono text-[10px] font-medium uppercase tracking-[0.2em] text-[#9A5B36]">
                         {{ experience.company }}
                       </p>
 
                       <h3
-                        class="font-display text-2xl font-semibold tracking-[-0.03em] text-[#1A1816] transition duration-300 md:text-3xl"
+                        class="font-display text-xl font-semibold tracking-[-0.025em] text-[#1C1917] md:text-2xl"
                       >
                         {{ experience.role }}
                       </h3>
 
-                      <p class="mt-1.5 text-xs text-[#787066]">
+                      <p class="mt-1 text-xs text-[#6F665C]">
                         {{ experience.location }}
                       </p>
                     </div>
 
                     <span
-                      class="w-fit rounded-full border border-[#436153]/20 bg-[#E6EFE9]/80 px-3.5 py-1 font-mono text-[9px] font-medium uppercase tracking-[0.16em] text-[#436153]"
+                      class="w-fit rounded-full border border-[#2F5143]/25 bg-[#DDE8E1] px-3.5 py-1 font-mono text-[9px] font-semibold uppercase tracking-[0.14em] text-[#244034]"
                     >
                       {{ experience.type }}
                     </span>
                   </div>
 
-                  <p class="mt-6 max-w-3xl text-sm leading-7 text-[#5A534B] md:text-[15px]">
+                  <p class="mt-4 max-w-3xl text-[14px] leading-6 text-[#504941]">
                     {{ experience.description }}
                   </p>
 
                   <!-- Technologies -->
-                  <div class="mt-6 flex flex-wrap gap-2">
+                  <div class="mt-4 flex flex-wrap gap-1.5">
                     @for (technology of experience.technologies; track technology.name) {
                       <span
-                        class="inline-flex items-center gap-2 rounded-full border border-[#1A1816]/[0.08] bg-[#F7F5F0]/85 px-3 py-1.5 text-[11px] font-medium text-[#3A3530] transition duration-300 hover:border-[#8C5E3C]/25 hover:bg-white"
+                        class="inline-flex items-center gap-1.5 rounded-full border border-[#1C1917]/[0.09] bg-[#F5EFE5] px-3 py-1 text-[11px] font-medium text-[#2E2925] transition duration-300 hover:border-[#2F5143]/30 hover:bg-[#DDE8E1]/60"
                       >
                         <span class="h-1.5 w-1.5 rounded-full" [class]="technology.dot"></span>
                         {{ technology.name }}
                       </span>
                     }
-                  </div>
-
-                  <!-- Subtle footer accent -->
-                  <div class="mt-7 flex items-center gap-3 border-t border-[#1A1816]/[0.06] pt-5">
-                    <div
-                      class="h-[1.5px] w-8 rounded-full bg-[#8C5E3C]/35 transition-all duration-500 group-hover:w-20 group-hover:bg-[#8C5E3C]"
-                    ></div>
-                    <span class="font-mono text-[9px] uppercase tracking-[0.22em] text-[#787066]">
-                      Experience {{ experience.number }}
-                    </span>
                   </div>
                 </div>
               </div>
@@ -123,14 +116,6 @@
           </article>
         }
       </div>
-    </div>
-
-    <!-- Bottom caption -->
-    <div class="mt-12 flex items-center gap-3 border-t border-[#1A1816]/[0.07] pt-5">
-      <span class="h-1.5 w-1.5 rounded-full bg-[#436153]"></span>
-      <span class="font-mono text-[10px] uppercase tracking-[0.24em] text-[#787066]">
-        Still writing the story
-      </span>
     </div>
   </div>
 </section>

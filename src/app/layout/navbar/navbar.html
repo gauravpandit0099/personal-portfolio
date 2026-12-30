@@ -1,20 +1,20 @@
 <!-- Floating navigation -->
-<nav class="fixed left-1/2 top-5 z-50 -translate-x-1/2 px-4 max-w-full">
+<nav class="fixed left-1/2 top-4 z-50 w-max max-w-[calc(100vw-1.5rem)] -translate-x-1/2">
   <div class="flex items-center gap-2">
     <!-- Logo island -->
     <a
       routerLink="/"
       data-cursor="button"
-      class="group flex h-12 items-center gap-2.5 rounded-2xl border border-[#1A1816]/[0.08] bg-white/75 px-3 shadow-[0_10px_32px_-16px_rgba(44,34,26,0.18)] backdrop-blur-xl transition-all duration-300 hover:border-[#8C5E3C]/25 hover:bg-white/95"
+      class="group flex h-11 shrink-0 items-center gap-2.5 whitespace-nowrap rounded-2xl border border-[#1C1917]/[0.09] bg-[#FCFBF7]/88 px-3 shadow-[0_10px_28px_-14px_rgba(44,34,26,0.18)] backdrop-blur-xl transition-all duration-300 hover:border-[#2F5143]/30 hover:bg-white"
     >
       <span
-        class="flex h-8 w-8 items-center justify-center rounded-xl border border-[#1A1816]/[0.08] bg-[#F7F5F0] font-serif-editorial text-lg font-medium text-[#1A1816] transition-all duration-300 group-hover:border-[#8C5E3C]/30 group-hover:bg-[#F3EAE1]"
+        class="flex h-7 w-7 items-center justify-center rounded-lg border border-[#2F5143]/15 bg-[#DDE8E1] font-serif-editorial text-base font-medium text-[#1C1917] transition-all duration-300 group-hover:border-[#9A5B36]/30 group-hover:bg-[#F2E2D5]"
       >
-        G<span class="text-[#8C5E3C]">.</span>
+        G<span class="text-[#9A5B36]">.</span>
       </span>
 
       <span
-        class="hidden pr-1 font-mono text-[10px] font-medium uppercase tracking-[0.22em] text-[#5A534B] transition-colors duration-300 group-hover:text-[#1A1816] sm:block"
+        class="hidden pr-1 font-mono text-[10px] font-medium uppercase tracking-[0.22em] text-[#504941] transition-colors duration-300 group-hover:text-[#1C1917] sm:block"
       >
         Gaurav
       </span>
@@ -22,7 +22,7 @@
 
     <!-- Navigation island -->
     <div
-      class="hidden h-12 items-center rounded-2xl border border-[#1A1816]/[0.08] bg-white/72 px-1.5 shadow-[0_10px_32px_-16px_rgba(44,34,26,0.16)] backdrop-blur-xl md:flex"
+      class="hidden h-11 shrink-0 items-center rounded-2xl border border-[#1C1917]/[0.09] bg-[#FCFBF7]/85 px-1.5 shadow-[0_10px_28px_-14px_rgba(44,34,26,0.16)] backdrop-blur-xl md:flex"
     >
       <a href="#about" data-cursor="link" class="nav-link group">
         <span>About</span>
@@ -49,14 +49,14 @@
     <a
       href="#contact"
       data-cursor="button"
-      class="group flex h-12 items-center gap-2 rounded-2xl border border-[#1A1816]/[0.08] bg-[#1A1816] px-3.5 text-[#FBF9F6] shadow-[0_12px_30px_-14px_rgba(26,24,22,0.38)] transition-all duration-300 hover:border-[#8C5E3C] hover:bg-[#8C5E3C]"
+      class="group flex h-11 shrink-0 items-center gap-2 whitespace-nowrap rounded-2xl border border-[#2F5143] bg-[#2F5143] px-3.5 text-[#FCFBF7] shadow-[0_10px_26px_-12px_rgba(31,54,45,0.48)] transition-all duration-300 hover:border-[#9A5B36] hover:bg-[#9A5B36]"
     >
-      <span class="hidden text-[11px] font-medium tracking-[0.01em] sm:block">
+      <span class="hidden text-[11px] font-medium tracking-[0.01em] sm:inline">
         Let's Talk
       </span>
 
       <span
-        class="flex h-7 w-7 items-center justify-center rounded-xl bg-white/[0.12] text-xs transition-transform duration-300 group-hover:rotate-45 group-hover:bg-white/[0.18]"
+        class="flex h-6 w-6 items-center justify-center rounded-lg bg-white/[0.16] text-[11px] transition-transform duration-300 group-hover:rotate-45 group-hover:bg-white/[0.24]"
       >
         ↗
       </span>
@@ -69,29 +69,29 @@
       [attr.aria-label]="menuOpen ? 'Close menu' : 'Open menu'"
       [attr.aria-expanded]="menuOpen"
       (click)="toggleMenu()"
-      class="flex h-12 w-12 items-center justify-center rounded-2xl border border-[#1A1816]/[0.08] bg-white/75 shadow-[0_10px_32px_-16px_rgba(44,34,26,0.18)] backdrop-blur-xl transition hover:bg-white/95 md:hidden"
+      class="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-[#1C1917]/[0.09] bg-[#FCFBF7]/88 shadow-[0_10px_28px_-14px_rgba(44,34,26,0.18)] backdrop-blur-xl transition hover:bg-white md:hidden"
     >
       @if (!menuOpen) {
         <span class="flex flex-col items-end gap-1.5">
-          <span class="h-[1.5px] w-4 rounded-full bg-[#1A1816]"></span>
-          <span class="h-[1.5px] w-3 rounded-full bg-[#787066]"></span>
-          <span class="h-[1.5px] w-4 rounded-full bg-[#1A1816]"></span>
+          <span class="h-[1.5px] w-4 rounded-full bg-[#1C1917]"></span>
+          <span class="h-[1.5px] w-3 rounded-full bg-[#6F665C]"></span>
+          <span class="h-[1.5px] w-4 rounded-full bg-[#1C1917]"></span>
         </span>
       } @else {
-        <span class="text-lg leading-none text-[#1A1816]">×</span>
+        <span class="text-lg leading-none text-[#1C1917]">×</span>
       }
     </button>
   </div>
 
   @if (menuOpen) {
     <div
-      class="absolute right-4 top-14 w-56 rounded-2xl border border-[#1A1816]/[0.08] bg-white/95 p-2 shadow-[0_24px_60px_-20px_rgba(44,34,26,0.22)] backdrop-blur-xl md:hidden"
+      class="absolute right-0 top-13 w-52 rounded-2xl border border-[#1C1917]/[0.09] bg-[#FCFBF7]/96 p-2 shadow-[0_24px_60px_-20px_rgba(44,34,26,0.24)] backdrop-blur-xl md:hidden"
     >
       <a
         href="#about"
         data-cursor="link"
         (click)="closeMenu()"
-        class="block rounded-xl px-4 py-2.5 text-xs font-medium text-[#5A534B] transition hover:bg-[#F3EAE1]/60 hover:text-[#1A1816]"
+        class="block rounded-xl px-4 py-2.5 text-xs font-medium text-[#504941] transition hover:bg-[#DDE8E1]/65 hover:text-[#1C1917]"
       >
         About
       </a>
@@ -100,7 +100,7 @@
         href="#skills"
         data-cursor="link"
         (click)="closeMenu()"
-        class="block rounded-xl px-4 py-2.5 text-xs font-medium text-[#5A534B] transition hover:bg-[#F3EAE1]/60 hover:text-[#1A1816]"
+        class="block rounded-xl px-4 py-2.5 text-xs font-medium text-[#504941] transition hover:bg-[#DDE8E1]/65 hover:text-[#1C1917]"
       >
         Skills
       </a>
@@ -109,7 +109,7 @@
         href="#experience"
         data-cursor="link"
         (click)="closeMenu()"
-        class="block rounded-xl px-4 py-2.5 text-xs font-medium text-[#5A534B] transition hover:bg-[#F3EAE1]/60 hover:text-[#1A1816]"
+        class="block rounded-xl px-4 py-2.5 text-xs font-medium text-[#504941] transition hover:bg-[#DDE8E1]/65 hover:text-[#1C1917]"
       >
         Experience
       </a>
@@ -118,7 +118,7 @@
         href="#projects"
         data-cursor="link"
         (click)="closeMenu()"
-        class="block rounded-xl px-4 py-2.5 text-xs font-medium text-[#5A534B] transition hover:bg-[#F3EAE1]/60 hover:text-[#1A1816]"
+        class="block rounded-xl px-4 py-2.5 text-xs font-medium text-[#504941] transition hover:bg-[#DDE8E1]/65 hover:text-[#1C1917]"
       >
         Projects
       </a>
@@ -127,7 +127,7 @@
         href="#contact"
         data-cursor="link"
         (click)="closeMenu()"
-        class="block rounded-xl px-4 py-2.5 text-xs font-medium text-[#5A534B] transition hover:bg-[#F3EAE1]/60 hover:text-[#1A1816]"
+        class="block rounded-xl px-4 py-2.5 text-xs font-medium text-[#504941] transition hover:bg-[#DDE8E1]/65 hover:text-[#1C1917]"
       >
         Contact
       </a>

@@ -1,79 +1,78 @@
 <!-- Services section -->
 <section
   id="services"
-  class="relative overflow-hidden px-5 py-16 sm:px-6 lg:px-10 lg:py-24"
+  class="section-band-warm relative overflow-hidden px-5 py-10 sm:px-6 lg:px-10 lg:py-14"
 >
   <div class="mx-auto max-w-7xl">
-    <div class="mb-10 flex flex-col justify-between gap-5 lg:flex-row lg:items-end">
+    <div class="mb-7 flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
       <div>
-        <div class="mb-4 flex items-center gap-3">
-          <span class="h-px w-8 bg-[#8C5E3C]/65"></span>
-          <span class="font-mono text-[10px] font-medium uppercase tracking-[0.28em] text-[#8C5E3C]">
+        <div class="mb-2.5 flex items-center gap-3">
+          <span class="h-[1.5px] w-8 bg-[#9A5B36]"></span>
+          <span class="font-mono text-[10px] font-medium uppercase tracking-[0.26em] text-[#9A5B36]">
             05 / Services
           </span>
         </div>
 
         <h2
-          class="font-display text-4xl font-semibold leading-[0.98] tracking-[-0.04em] text-[#1A1816] md:text-5xl lg:text-6xl"
+          class="font-display text-4xl font-semibold leading-[1] tracking-[-0.04em] text-[#1C1917] md:text-5xl"
         >
           What I
-          <span class="editorial-accent text-[1.12em]">do</span><span class="text-[#8C5E3C]">.</span>
+          <span class="editorial-accent text-[1.1em]">do</span><span class="text-[#9A5B36]">.</span>
         </h2>
       </div>
 
-      <p class="max-w-md text-sm leading-7 text-[#5A534B]">
+      <p class="max-w-md text-sm leading-6 text-[#504941]">
         From backend architecture to polished interfaces, I build the systems that turn ideas into
         usable digital products.
       </p>
     </div>
 
     <!-- Services grid -->
-    <div
-      class="grid gap-px overflow-hidden rounded-[1.75rem] border border-[#1A1816]/[0.08] bg-[#1A1816]/[0.08] shadow-[0_14px_40px_-24px_rgba(58,46,36,0.12)] sm:grid-cols-2 lg:grid-cols-3"
-    >
+    <div class="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
       @for (service of services; track service.number; let i = $index) {
         <article
-          class="service-card group relative flex min-h-[260px] flex-col justify-between overflow-hidden bg-white/80 p-6 backdrop-blur-md transition-colors duration-400 hover:bg-white lg:p-7"
-          [style.animation-delay]="i * 70 + 'ms'"
+          class="service-card surface-card surface-card-hover group relative flex min-h-[225px] flex-col justify-between overflow-hidden rounded-[1.5rem] p-5 lg:p-6"
+          [style.animation-delay]="i * 60 + 'ms'"
         >
           <div
-            class="absolute left-0 top-0 h-[2px] w-0 bg-[#8C5E3C] transition-all duration-500 group-hover:w-full"
+            class="absolute left-0 top-0 h-[2.5px] w-0 bg-[#2F5143] transition-all duration-500 group-hover:w-full"
           ></div>
 
           <div>
             <div class="flex items-start justify-between">
               <span
-                class="font-mono text-[11px] font-medium text-[#8C8277] transition duration-300 group-hover:text-[#8C5E3C]"
+                class="rounded-md bg-[#F2E2D5]/80 px-2 py-0.5 font-mono text-[10px] font-semibold text-[#7E4829] transition duration-300 group-hover:bg-[#2F5143] group-hover:text-[#FCFBF7]"
               >
                 {{ service.number }}
               </span>
 
               <span
-                class="flex h-9 w-9 items-center justify-center rounded-xl border border-[#1A1816]/[0.08] bg-[#F7F5F0] font-mono text-xs text-[#5A534B] transition-all duration-400 group-hover:border-[#8C5E3C]/25 group-hover:bg-[#F3EAE1] group-hover:text-[#8C5E3C]"
+                class="flex h-9 w-9 items-center justify-center rounded-xl border font-mono text-xs transition-all duration-300"
+                [class]="i % 2 === 0 ? 'border-[#BED0C5] bg-[#DDE8E1] text-[#244034]' : 'border-[#DFC6B1] bg-[#F2E2D5] text-[#7E4829]'"
               >
                 {{ service.icon }}
               </span>
             </div>
 
-            <div class="mt-6">
+            <div class="mt-4">
               <h3
-                class="font-display text-xl font-semibold leading-snug tracking-[-0.025em] text-[#1A1816]"
+                class="font-display text-lg font-semibold leading-snug tracking-[-0.025em] text-[#1C1917]"
               >
                 {{ service.title }}
               </h3>
 
-              <p class="mt-2.5 text-[13px] leading-6 text-[#5A534B]">
+              <p class="mt-2 text-[12.5px] leading-5 text-[#504941]">
                 {{ service.description }}
               </p>
             </div>
           </div>
 
           <!-- Tags & indicator -->
-          <div class="mt-7 flex items-end justify-between gap-3">
+          <div class="mt-5 flex items-end justify-between gap-3">
             <div class="flex flex-wrap gap-1.5">
               @for (tag of service.tags; track tag) {
                 <span
-                  class="rounded-full border border-[#1A1816]/[0.08] bg-[#F7F5F0]/90 px-2.5 py-1 font-mono text-[9px] text-[#4A433C] transition duration-300 group-hover:border-[#8C5E3C]/20"
+                  class="rounded-full border border-[#1C1917]/[0.08] bg-[#F5EFE5] px-2.5 py-0.5 font-mono text-[9px] font-medium text-[#3A3530] transition duration-300 group-hover:border-[#2F5143]/25"
                 >
                   {{ tag }}
                 </span>
@@ -81,7 +80,7 @@
             </div>
 
             <span
-              class="shrink-0 text-sm text-[#A59C90] transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#8C5E3C]"
+              class="shrink-0 text-sm text-[#A59C90] transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#9A5B36]"
             >
               ↗
             </span>
