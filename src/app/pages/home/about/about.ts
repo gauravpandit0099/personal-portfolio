@@ -17,14 +17,14 @@ export class About {
 
   /* Core technologies */
   technologies = [
-    { name: 'PHP', dot: 'bg-[#504941]' },
-    { name: 'Laravel', dot: 'bg-[#9A5B36]' },
-    { name: 'Angular', dot: 'bg-[#7E4829]' },
-    { name: 'React.js', dot: 'bg-[#2F5143]' },
-    { name: 'MySQL', dot: 'bg-[#B37D4C]' },
-    { name: 'TypeScript', dot: 'bg-[#504941]' },
-    { name: 'REST APIs', dot: 'bg-[#2F5143]' },
-    { name: 'React Native', dot: 'bg-[#2F5143]' }
+    { name: 'PHP' },
+    { name: 'Laravel' },
+    { name: 'Angular' },
+    { name: 'React.js' },
+    { name: 'MySQL' },
+    { name: 'TypeScript' },
+    { name: 'REST APIs' },
+    { name: 'React Native' }
   ];
 
   /* What I work on */
@@ -33,25 +33,25 @@ export class About {
       number: '01',
       title: 'Frontend Development',
       description:
-        'Building responsive web interfaces and reusable components using Angular, React.js, TypeScript and JavaScript.'
+        'Responsive web interfaces and reusable components using Angular, React.js, and TypeScript.'
     },
     {
       number: '02',
       title: 'Backend Development',
       description:
-        'Developing Laravel applications, REST APIs, authentication, business logic and database-driven systems.'
+        'Laravel applications, REST APIs, authentication, business logic, and database systems.'
     },
     {
       number: '03',
       title: 'Enterprise Systems',
       description:
-        'Working on role-based applications, configurable workflows, multi-module platforms and business processes.'
+        'Role-based applications, configurable workflows, multi-module platforms, and business logic.'
     },
     {
       number: '04',
-      title: 'Integration & Performance',
+      title: 'Integration & Scale',
       description:
-        'Integrating third-party APIs, payment services and background jobs while improving database and application performance.'
+        'Third-party APIs, payment gateways, background queues, and query performance.'
     }
   ];
 }

@@ -1,37 +1,18 @@
-/* Experience journey entrance */
+/* Swiss experience row entrance */
 .experience-entry {
   opacity: 0;
-  transform: translateY(18px);
-  animation: experienceReveal 0.7s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-/* Soft vertical progress shimmer along the spine */
-.experience-beam {
-  animation: timelineBeam 5.5s ease-in-out infinite;
+  transform: translateY(12px);
+  animation: experienceReveal 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 @keyframes experienceReveal {
   from {
     opacity: 0;
-    transform: translateY(18px);
+    transform: translateY(12px);
   }
   to {
     opacity: 1;
     transform: translateY(0);
-  }
-}
-
-@keyframes timelineBeam {
-  0% {
-    transform: translateY(-100%);
-    opacity: 0;
-  }
-  20%, 80% {
-    opacity: 0.9;
-  }
-  100% {
-    transform: translateY(520%);
-    opacity: 0;
   }
 }
 
@@ -40,10 +21,5 @@
     opacity: 1;
     transform: none;
     animation: none;
-  }
-
-  .experience-beam {
-    animation: none;
-    opacity: 0;
   }
 }

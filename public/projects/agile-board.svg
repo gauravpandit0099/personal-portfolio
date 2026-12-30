@@ -1,98 +1,50 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#E7DFD1"/>
-      <stop offset="0.55" stop-color="#DCE4DC"/>
-      <stop offset="1" stop-color="#E8DDD0"/>
-    </linearGradient>
-    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(520 70) rotate(130) scale(260)">
-      <stop stop-color="#C99B78" stop-opacity="0.38"/>
-      <stop offset="1" stop-color="#C99B78" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(120 300) rotate(20) scale(240)">
-      <stop stop-color="#799B87" stop-opacity="0.36"/>
-      <stop offset="1" stop-color="#799B87" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="shadow" x="30" y="20" width="580" height="330" filterUnits="userSpaceOnUse">
-      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#1F362D" flood-opacity="0.18"/>
-    </filter>
-  </defs>
-  <rect width="640" height="360" fill="url(#bg)"/>
-  <rect width="640" height="360" fill="url(#glow1)"/>
-  <rect width="640" height="360" fill="url(#glow2)"/>
-  <!-- Subtle dot grid -->
-  <g opacity="0.22" fill="#2F5143">
-    <circle cx="44" cy="44" r="1.5"/><circle cx="76" cy="44" r="1.5"/><circle cx="564" cy="316" r="1.5"/><circle cx="596" cy="316" r="1.5"/>
-    <circle cx="44" cy="76" r="1.5"/><circle cx="596" cy="284" r="1.5"/>
+  <rect width="640" height="360" fill="#171717"/>
+  <!-- Architectural grid lines -->
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1">
+    <line x1="160" y1="0" x2="160" y2="360"/><line x1="320" y1="0" x2="320" y2="360"/><line x1="480" y1="0" x2="480" y2="360"/>
+    <line x1="0" y1="120" x2="640" y2="120"/><line x1="0" y1="240" x2="640" y2="240"/>
   </g>
-  <!-- Main App Window -->
-  <g filter="url(#shadow)">
-    <rect x="64" y="42" width="512" height="276" rx="18" fill="#FCFBF7" stroke="#1C1917" stroke-opacity="0.08"/>
-    <!-- Top bar -->
-    <path d="M64 60C64 50.059 72.059 42 82 42H558C567.941 42 576 50.059 576 60V84H64V60Z" fill="#243E34"/>
-    <circle cx="88" cy="63" r="4.5" fill="#D9A782"/>
-    <circle cx="104" cy="63" r="4.5" fill="#E5DEC9" fill-opacity="0.6"/>
-    <circle cx="120" cy="63" r="4.5" fill="#8EB29E"/>
-    <text x="144" y="67" font-family="ui-monospace, monospace" font-size="11" font-weight="600" letter-spacing="1.6" fill="#FCFBF7" fill-opacity="0.92">SPRINT 14 · BOARD</text>
-    <rect x="462" y="53" width="94" height="20" rx="10" fill="#FCFBF7" fill-opacity="0.14"/>
-    <circle cx="476" cy="63" r="3.5" fill="#E5B896"/>
-    <text x="486" y="67" font-family="ui-monospace, monospace" font-size="9" font-weight="600" fill="#FCFBF7">ACTIVE</text>
-    <!-- Column 1: TO DO -->
-    <rect x="84" y="102" width="148" height="196" rx="12" fill="#F2ECE2"/>
-    <text x="98" y="123" font-family="ui-monospace, monospace" font-size="9" font-weight="700" letter-spacing="1" fill="#6F665C">TO DO</text>
-    <rect x="200" y="112" width="18" height="15" rx="7.5" fill="#E2D9C9"/>
-    <text x="206" y="123" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#504941">3</text>
-    <!-- Card 1a -->
-    <rect x="94" y="135" width="128" height="58" rx="9" fill="#FCFBF7" stroke="#1C1917" stroke-opacity="0.07"/>
-    <rect x="104" y="146" width="38" height="11" rx="5.5" fill="#F2E2D5"/>
-    <text x="112" y="154" font-family="ui-monospace, monospace" font-size="6.5" font-weight="700" fill="#9A5B36">HIGH</text>
-    <rect x="104" y="164" width="96" height="6" rx="3" fill="#2E2925" fill-opacity="0.72"/>
-    <rect x="104" y="175" width="64" height="5" rx="2.5" fill="#D4CABA"/>
-    <circle cx="206" cy="179" r="7" fill="#2F5143"/>
-    <!-- Card 1b -->
-    <rect x="94" y="201" width="128" height="52" rx="9" fill="#FCFBF7" stroke="#1C1917" stroke-opacity="0.07"/>
-    <rect x="104" y="212" width="44" height="10" rx="5" fill="#DDE8E1"/>
-    <rect x="104" y="229" width="84" height="6" rx="3" fill="#504941" fill-opacity="0.6"/>
-    <rect x="104" y="239" width="52" height="4.5" rx="2.25" fill="#D4CABA"/>
-    <!-- Column 2: IN PROGRESS -->
-    <rect x="246" y="102" width="148" height="196" rx="12" fill="#F4E6D9"/>
-    <text x="260" y="123" font-family="ui-monospace, monospace" font-size="9" font-weight="700" letter-spacing="1" fill="#7E4829">IN PROGRESS</text>
-    <rect x="362" y="112" width="18" height="15" rx="7.5" fill="#E8CFB9"/>
-    <text x="368" y="123" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#7E4829">2</text>
-    <!-- Active Highlighted Card -->
-    <rect x="256" y="135" width="128" height="72" rx="9" fill="#FCFBF7" stroke="#9A5B36" stroke-opacity="0.45" stroke-width="1.2"/>
-    <rect x="266" y="146" width="44" height="11" rx="5.5" fill="#9A5B36"/>
-    <text x="273" y="154" font-family="ui-monospace, monospace" font-size="6.5" font-weight="700" fill="#FCFBF7">SPRINT</text>
-    <rect x="266" y="164" width="102" height="6.5" rx="3.25" fill="#1C1917" fill-opacity="0.82"/>
-    <rect x="266" y="176" width="76" height="5" rx="2.5" fill="#C9BFAF"/>
-    <rect x="266" y="191" width="74" height="4.5" rx="2.25" fill="#EAE0D5"/>
-    <rect x="266" y="191" width="48" height="4.5" rx="2.25" fill="#9A5B36"/>
-    <circle cx="368" cy="191" r="7" fill="#9A5B36"/>
-    <!-- Card 2b -->
-    <rect x="256" y="216" width="128" height="56" rx="9" fill="#FCFBF7" stroke="#1C1917" stroke-opacity="0.07"/>
-    <rect x="266" y="228" width="40" height="10" rx="5" fill="#F2E2D5"/>
-    <rect x="266" y="245" width="90" height="6" rx="3" fill="#504941" fill-opacity="0.65"/>
-    <rect x="266" y="256" width="58" height="4.5" rx="2.25" fill="#D4CABA"/>
-    <!-- Column 3: DONE -->
-    <rect x="408" y="102" width="148" height="196" rx="12" fill="#DFE9E2"/>
-    <text x="422" y="123" font-family="ui-monospace, monospace" font-size="9" font-weight="700" letter-spacing="1" fill="#244034">DONE</text>
-    <rect x="524" y="112" width="18" height="15" rx="7.5" fill="#C5D8CB"/>
-    <text x="530" y="123" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#244034">4</text>
-    <!-- Card 3a -->
-    <rect x="418" y="135" width="128" height="54" rx="9" fill="#FCFBF7" stroke="#2F5143" stroke-opacity="0.22"/>
-    <circle cx="433" cy="151" r="6" fill="#2F5143"/>
-    <path d="M430 151L432.2 153.2L436.2 148.8" stroke="#FCFBF7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="446" y="148" width="76" height="6" rx="3" fill="#244034" fill-opacity="0.78"/>
-    <rect x="428" y="166" width="88" height="5" rx="2.5" fill="#C9D6CE"/>
-    <!-- Card 3b -->
-    <rect x="418" y="197" width="128" height="54" rx="9" fill="#FCFBF7" stroke="#2F5143" stroke-opacity="0.22"/>
-    <circle cx="433" cy="213" r="6" fill="#2F5143"/>
-    <path d="M430 213L432.2 215.2L436.2 210.8" stroke="#FCFBF7" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-    <rect x="446" y="210" width="84" height="6" rx="3" fill="#244034" fill-opacity="0.78"/>
-    <rect x="428" y="228" width="72" height="5" rx="2.5" fill="#C9D6CE"/>
-    <!-- Mini sprint summary bar -->
-    <rect x="418" y="261" width="128" height="24" rx="8" fill="#243E34"/>
-    <text x="430" y="276" font-family="ui-monospace, monospace" font-size="8" font-weight="600" fill="#DCE6DF">68% COMPLETE</text>
-    <circle cx="531" cy="273" r="4" fill="#E5B896"/>
-  </g>
+  <!-- Top label -->
+  <text x="52" y="54" font-family="ui-monospace, monospace" font-size="11" font-weight="700" letter-spacing="2" fill="#E86A55">01 / SPRINT BOARD</text>
+  <rect x="498" y="38" width="90" height="22" fill="#C2412D"/>
+  <text x="515" y="53" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#FFFFFF">BUILDING</text>
+  <!-- Kanban frame -->
+  <rect x="52" y="76" width="536" height="236" fill="#FFFFFF" stroke="#FFFFFF"/>
+  <!-- Column headers -->
+  <line x1="52" y1="112" x2="588" y2="112" stroke="#171717" stroke-width="1"/>
+  <line x1="230" y1="76" x2="230" y2="312" stroke="#171717" stroke-opacity="0.16"/>
+  <line x1="409" y1="76" x2="409" y2="312" stroke="#171717" stroke-opacity="0.16"/>
+  <text x="70" y="99" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1.5" fill="#171717">TO DO (03)</text>
+  <text x="248" y="99" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1.5" fill="#C2412D">ACTIVE (02)</text>
+  <text x="427" y="99" font-family="ui-monospace, monospace" font-size="10" font-weight="700" letter-spacing="1.5" fill="#171717">DONE (04)</text>
+  <!-- Col 1 cards -->
+  <rect x="68" y="128" width="146" height="62" fill="#F6F5F3" stroke="#171717" stroke-opacity="0.14"/>
+  <rect x="80" y="140" width="38" height="8" fill="#171717"/>
+  <rect x="80" y="158" width="112" height="6" fill="#52504C"/>
+  <rect x="80" y="170" width="76" height="5" fill="#B5B2AC"/>
+  <rect x="68" y="202" width="146" height="56" fill="#F6F5F3" stroke="#171717" stroke-opacity="0.14"/>
+  <rect x="80" y="216" width="96" height="6" fill="#52504C"/>
+  <rect x="80" y="228" width="60" height="5" fill="#B5B2AC"/>
+  <!-- Col 2 highlighted card -->
+  <rect x="246" y="128" width="146" height="84" fill="#171717"/>
+  <rect x="258" y="142" width="46" height="10" fill="#C2412D"/>
+  <rect x="258" y="162" width="114" height="6" fill="#FFFFFF"/>
+  <rect x="258" y="174" width="84" height="5" fill="#FFFFFF" fill-opacity="0.45"/>
+  <rect x="258" y="194" width="122" height="5" fill="#FFFFFF" fill-opacity="0.2"/>
+  <rect x="258" y="194" width="78" height="5" fill="#C2412D"/>
+  <rect x="246" y="224" width="146" height="56" fill="#F9ECE9" stroke="#C2412D" stroke-opacity="0.4"/>
+  <rect x="258" y="238" width="96" height="6" fill="#171717"/>
+  <rect x="258" y="250" width="64" height="5" fill="#C2412D" fill-opacity="0.55"/>
+  <!-- Col 3 done cards -->
+  <rect x="425" y="128" width="146" height="54" fill="#F6F5F3" stroke="#171717" stroke-opacity="0.14"/>
+  <rect x="437" y="144" width="10" height="10" fill="#171717"/>
+  <rect x="455" y="146" width="92" height="6" fill="#171717"/>
+  <rect x="437" y="164" width="74" height="4.5" fill="#B5B2AC"/>
+  <rect x="425" y="194" width="146" height="54" fill="#F6F5F3" stroke="#171717" stroke-opacity="0.14"/>
+  <rect x="437" y="210" width="10" height="10" fill="#171717"/>
+  <rect x="455" y="212" width="100" height="6" fill="#171717"/>
+  <rect x="437" y="230" width="66" height="4.5" fill="#B5B2AC"/>
+  <rect x="425" y="260" width="146" height="32" fill="#C2412D"/>
+  <text x="441" y="280" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" letter-spacing="1.2" fill="#FFFFFF">68% COMPLETE →</text>
 </svg>

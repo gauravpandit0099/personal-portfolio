@@ -1,20 +1,12 @@
-/* Hero soft entrance and dead-centered ambient float */
+/* Crisp Swiss hero entrance */
 .hero-content {
-  animation: heroReveal 0.85s cubic-bezier(0.16, 1, 0.3, 1) both;
-}
-
-.hero-visual {
-  animation: visualReveal 1s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both;
-}
-
-.hero-card {
-  animation: cardFloat 6.5s ease-in-out infinite;
+  animation: heroReveal 0.65s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 @keyframes heroReveal {
   from {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(14px);
   }
   to {
     opacity: 1;
@@ -22,42 +14,8 @@
   }
 }
 
-@keyframes visualReveal {
-  from {
-    opacity: 0;
-    transform: scale(0.95) translateY(12px);
-  }
-  to {
-    opacity: 1;
-    transform: scale(1) translateY(0);
-  }
-}
-
-/* Pure vertical drift — never double-translates the centered card */
-@keyframes cardFloat {
-  0%, 100% {
-    transform: translateY(0) rotate(-1deg);
-  }
-  50% {
-    transform: translateY(-8px) rotate(0.6deg);
-  }
-}
-
-@media (max-width: 639px) {
-  @keyframes cardFloat {
-    0%, 100% {
-      transform: translateY(0) rotate(-0.6deg);
-    }
-    50% {
-      transform: translateY(-4px) rotate(0.4deg);
-    }
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .hero-content,
-  .hero-visual,
-  .hero-card {
+  .hero-content {
     animation: none;
   }
 }

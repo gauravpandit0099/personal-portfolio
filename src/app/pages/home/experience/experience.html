@@ -1,186 +1,97 @@
-<!-- Experience journey section -->
-<section
-  id="experience"
-  class="section-band-sage relative overflow-hidden px-5 py-10 sm:px-6 lg:px-10 lg:py-14"
->
+<!-- Swiss tabular career journey -->
+<section id="experience" class="border-b border-[#171717]/15 px-5 py-10 sm:px-6 lg:px-10 lg:py-12">
   <div class="mx-auto max-w-7xl">
-    <!-- Section heading -->
-    <div class="mb-8 flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+    <!-- Header -->
+    <div class="mb-6 flex flex-col justify-between gap-3 border-b border-[#171717] pb-4 lg:flex-row lg:items-end">
       <div>
-        <div class="mb-2.5 flex items-center gap-3">
-          <span class="h-[1.5px] w-8 bg-[#9A5B36]"></span>
-          <span class="font-mono text-[10px] font-medium uppercase tracking-[0.26em] text-[#9A5B36]">
-            03 / Experience
-          </span>
-        </div>
-
-        <h2
-          class="font-display text-4xl font-semibold leading-[1] tracking-[-0.04em] text-[#1C1917] md:text-5xl"
-        >
-          My career
-          <span class="editorial-accent text-[1.1em]">journey</span><span class="text-[#9A5B36]">.</span>
+        <span class="font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-[#C2412D]">
+          03 / Experience
+        </span>
+        <h2 class="mt-1.5 font-display text-3xl font-bold leading-none tracking-[-0.045em] text-[#171717] md:text-[42px]">
+          Career journey<span class="text-[#C2412D]">.</span>
         </h2>
       </div>
-
-      <p class="max-w-md text-sm leading-6 text-[#504941]">
-        Every role has sharpened how I design, architect, and ship reliable software products —
-        from mobile apps to enterprise platforms.
-      </p>
+      <span class="inline-flex w-fit items-center gap-2 bg-[#C2412D] px-3 py-1 font-mono text-[10px] font-semibold uppercase tracking-[0.16em] text-white">
+        2022 — Present
+      </span>
     </div>
 
-    <!-- Centered journey timeline -->
-    <div class="relative mx-auto max-w-5xl">
-      <!-- Top anchor pill -->
-      <div class="mb-5 flex justify-start pl-0.5 md:justify-center md:pl-0">
-        <span
-          class="inline-flex items-center gap-2 rounded-full border border-[#2F5143]/25 bg-[#243E34] px-3.5 py-1 font-mono text-[9.5px] font-medium uppercase tracking-[0.2em] text-[#FCFBF7] shadow-sm"
+    <!-- Tabular Swiss journey rows -->
+    <div class="divide-y divide-[#171717]/15 border-b border-[#171717]/15">
+      @for (experience of experiences; track experience.number; let i = $index) {
+        <article
+          class="experience-entry group grid gap-4 py-7 transition-colors duration-200 hover:bg-white/70 md:grid-cols-[200px_1fr_110px] md:gap-8 md:px-4"
+          [style.animation-delay]="i * 90 + 'ms'"
         >
-          <span class="relative flex h-1.5 w-1.5">
-            <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#E5B896] opacity-70"></span>
-            <span class="relative h-1.5 w-1.5 rounded-full bg-[#E5B896]"></span>
-          </span>
-          Present · 2026
-        </span>
-      </div>
+          <!-- Column 1: Date & Location -->
+          <div>
+            <p class="font-mono text-xs font-semibold text-[#171717]">
+              {{ experience.period }}
+            </p>
+            <p class="mt-1 text-xs text-[#6B6964]">
+              {{ experience.location }}
+            </p>
+            <span class="mt-2 inline-block font-mono text-[10px] uppercase tracking-[0.14em] text-[#6B6964]">
+              Milestone {{ experience.number }}
+            </span>
+          </div>
 
-      <!-- Vertical journey spine -->
-      <div
-        class="pointer-events-none absolute bottom-8 left-[15px] top-8 w-[2px] overflow-hidden rounded-full bg-gradient-to-b from-[#2F5143]/45 via-[#9A5B36]/35 to-[#2F5143]/20 md:left-1/2 md:-translate-x-1/2"
-      >
-        <div
-          class="experience-beam h-24 w-full bg-gradient-to-b from-transparent via-[#9A5B36] to-transparent"
-        ></div>
-      </div>
-
-      <!-- Milestones -->
-      <div class="relative space-y-6 md:space-y-4">
-        @for (experience of experiences; track experience.number; let i = $index) {
-          <article
-            class="experience-entry group relative pl-10 md:grid md:grid-cols-2 md:items-start md:gap-10 md:pl-0"
-            [style.animation-delay]="i * 120 + 'ms'"
-          >
-            <!-- Spine milestone node -->
-            <div
-              class="absolute left-[15px] top-5 z-10 flex h-8 w-8 -translate-x-1/2 items-center justify-center rounded-full border-2 shadow-sm transition-transform duration-300 group-hover:scale-110 md:left-1/2"
-              [class]="experience.isCurrent
-                ? 'border-[#2F5143] bg-[#243E34] text-[#FCFBF7]'
-                : 'border-[#9A5B36]/60 bg-[#FCFBF7] text-[#7E4829]'"
-            >
-              <span class="font-mono text-[10px] font-semibold">{{ experience.number }}</span>
-            </div>
-
-            <!-- Date / location side label (desktop alternating) -->
-            <div
-              class="mb-2 hidden md:block md:pt-5"
-              [class]="i % 2 === 0 ? 'md:order-2 md:text-left' : 'md:order-1 md:text-right'"
-            >
+          <!-- Column 2: Role, Company, Highlights, Stack -->
+          <div>
+            <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+              <h3 class="font-display text-xl font-bold tracking-[-0.025em] text-[#171717] md:text-2xl">
+                {{ experience.role }}
+              </h3>
               <span
-                class="inline-flex items-center gap-2 rounded-full border px-3 py-1 font-mono text-[10px] font-medium uppercase tracking-[0.14em]"
-                [class]="experience.isCurrent
-                  ? 'border-[#2F5143]/25 bg-[#DDE8E1] text-[#244034]'
-                  : 'border-[#9A5B36]/25 bg-[#F2E2D5] text-[#7E4829]'"
+                class="font-mono text-[11px] font-semibold uppercase tracking-[0.1em]"
+                [class]="experience.isCurrent ? 'text-[#C2412D]' : 'text-[#52504C]'"
               >
-                {{ experience.period }}
+                @ {{ experience.company }}
               </span>
-
-              <p class="mt-2 text-xs font-medium text-[#504941]">
-                {{ experience.location }}
-              </p>
-
-              <p class="mt-0.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[#6F665C]">
-                {{ experience.duration }} · {{ experience.type }}
-              </p>
             </div>
 
-            <!-- Compact milestone card (alternates left / right on desktop) -->
-            <div
-              class="surface-card surface-card-hover relative overflow-hidden rounded-[1.35rem] p-5 sm:p-6"
-              [class]="i % 2 === 0 ? 'md:order-1' : 'md:order-2'"
-            >
-              <!-- Accent top strip -->
-              <div
-                class="absolute inset-x-0 top-0 h-[3px]"
-                [class]="experience.isCurrent ? 'bg-[#2F5143]' : 'bg-[#9A5B36]/80'"
-              ></div>
+            <p class="mt-2 max-w-2xl text-[13.5px] leading-6 text-[#52504C]">
+              {{ experience.summary }}
+            </p>
 
-              <!-- Mobile date row -->
-              <div class="mb-2.5 flex flex-wrap items-center justify-between gap-2 md:hidden">
+            <ul class="mt-3 grid gap-1.5 sm:grid-cols-1">
+              @for (item of experience.highlights; track item) {
+                <li class="flex items-start gap-2.5 text-[12.5px] leading-5 text-[#171717]">
+                  <span class="mt-1.5 h-1.5 w-1.5 shrink-0 bg-[#C2412D]"></span>
+                  <span>{{ item }}</span>
+                </li>
+              }
+            </ul>
+
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              @for (technology of experience.technologies; track technology.name) {
                 <span
-                  class="rounded-full px-2.5 py-0.5 font-mono text-[9.5px] font-medium uppercase tracking-[0.12em]"
-                  [class]="experience.isCurrent
-                    ? 'bg-[#DDE8E1] text-[#244034]'
-                    : 'bg-[#F2E2D5] text-[#7E4829]'"
+                  class="border border-[#171717]/15 bg-white px-2.5 py-0.5 font-mono text-[10px] font-medium text-[#171717]"
                 >
-                  {{ experience.period }}
+                  {{ technology.name }}
                 </span>
-                <span class="font-mono text-[9.5px] text-[#6F665C]">
-                  {{ experience.duration }}
-                </span>
-              </div>
-
-              <!-- Role & Company -->
-              <div class="flex items-start justify-between gap-3">
-                <div>
-                  <p class="font-mono text-[10px] font-semibold uppercase tracking-[0.18em] text-[#9A5B36]">
-                    {{ experience.company }}
-                  </p>
-                  <h3 class="mt-1 font-display text-lg font-semibold leading-snug tracking-[-0.02em] text-[#1C1917] sm:text-xl">
-                    {{ experience.role }}
-                  </h3>
-                </div>
-
-                @if (experience.isCurrent) {
-                  <span
-                    class="shrink-0 rounded-full border border-[#2F5143]/20 bg-[#DDE8E1] px-2.5 py-0.5 font-mono text-[9px] font-semibold uppercase tracking-[0.14em] text-[#244034]"
-                  >
-                    Now
-                  </span>
-                }
-              </div>
-
-              <!-- Concise summary -->
-              <p class="mt-2.5 text-[13px] leading-5 text-[#504941]">
-                {{ experience.summary }}
-              </p>
-
-              <!-- Crisp highlights -->
-              <ul class="mt-3.5 space-y-1.5 border-t border-[#1C1917]/[0.07] pt-3.5">
-                @for (item of experience.highlights; track item) {
-                  <li class="flex items-start gap-2 text-[12.5px] leading-5 text-[#3A3530]">
-                    <span
-                      class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full"
-                      [class]="experience.isCurrent ? 'bg-[#2F5143]' : 'bg-[#9A5B36]'"
-                    ></span>
-                    <span>{{ item }}</span>
-                  </li>
-                }
-              </ul>
-
-              <!-- Tech chips -->
-              <div class="mt-4 flex flex-wrap gap-1.5">
-                @for (technology of experience.technologies; track technology.name) {
-                  <span
-                    class="inline-flex items-center gap-1.5 rounded-full border border-[#1C1917]/[0.08] bg-[#F5EFE5] px-2.5 py-0.5 text-[10px] font-medium text-[#2E2925]"
-                  >
-                    <span class="h-1.5 w-1.5 rounded-full" [class]="technology.dot"></span>
-                    {{ technology.name }}
-                  </span>
-                }
-              </div>
+              }
             </div>
-          </article>
-        }
-      </div>
+          </div>
 
-      <!-- Bottom origin pill -->
-      <div class="mt-5 flex justify-start pl-0.5 md:justify-center md:pl-0">
-        <span
-          class="inline-flex items-center gap-2 rounded-full border border-[#9A5B36]/25 bg-[#F2E2D5] px-3.5 py-1 font-mono text-[9.5px] font-medium uppercase tracking-[0.2em] text-[#7E4829]"
-        >
-          <span class="h-1.5 w-1.5 rounded-full bg-[#9A5B36]"></span>
-          Journey Started · Sep 2022
-        </span>
-      </div>
+          <!-- Column 3: Status / Duration -->
+          <div class="md:text-right">
+            @if (experience.isCurrent) {
+              <span class="inline-flex items-center gap-1.5 font-mono text-[11px] font-bold uppercase tracking-[0.14em] text-[#C2412D]">
+                <span class="h-1.5 w-1.5 animate-pulse bg-[#C2412D]"></span>
+                Now
+              </span>
+            } @else {
+              <span class="font-mono text-[11px] font-semibold text-[#52504C]">
+                {{ experience.duration }}
+              </span>
+            }
+            <p class="mt-1 font-mono text-[9.5px] uppercase tracking-[0.12em] text-[#6B6964]">
+              {{ experience.type }}
+            </p>
+          </div>
+        </article>
+      }
     </div>
   </div>
 </section>

@@ -1,87 +1,58 @@
-<!-- Services section -->
-<section
-  id="services"
-  class="section-band-warm relative overflow-hidden px-5 py-10 sm:px-6 lg:px-10 lg:py-14"
->
+<!-- Swiss Services section -->
+<section id="services" class="border-b border-[#171717]/15 px-5 py-10 sm:px-6 lg:px-10 lg:py-12">
   <div class="mx-auto max-w-7xl">
-    <div class="mb-7 flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+    <div class="mb-6 flex flex-col justify-between gap-3 border-b border-[#171717] pb-4 lg:flex-row lg:items-end">
       <div>
-        <div class="mb-2.5 flex items-center gap-3">
-          <span class="h-[1.5px] w-8 bg-[#9A5B36]"></span>
-          <span class="font-mono text-[10px] font-medium uppercase tracking-[0.26em] text-[#9A5B36]">
-            05 / Services
-          </span>
-        </div>
-
-        <h2
-          class="font-display text-4xl font-semibold leading-[1] tracking-[-0.04em] text-[#1C1917] md:text-5xl"
-        >
-          What I
-          <span class="editorial-accent text-[1.1em]">do</span><span class="text-[#9A5B36]">.</span>
+        <span class="font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-[#C2412D]">
+          05 / Services
+        </span>
+        <h2 class="mt-1.5 font-display text-3xl font-bold leading-none tracking-[-0.045em] text-[#171717] md:text-[42px]">
+          What I do<span class="text-[#C2412D]">.</span>
         </h2>
       </div>
-
-      <p class="max-w-md text-sm leading-6 text-[#504941]">
+      <p class="max-w-md text-[13px] leading-5 text-[#52504C]">
         From backend architecture to polished interfaces, I build the systems that turn ideas into
-        usable digital products.
+        dependable digital products.
       </p>
     </div>
 
-    <!-- Services grid -->
-    <div class="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
+    <!-- Crisp 3x2 exposed hairline Swiss grid -->
+    <div class="grid gap-px border border-[#171717]/15 bg-[#171717]/15 sm:grid-cols-2 lg:grid-cols-3">
       @for (service of services; track service.number; let i = $index) {
         <article
-          class="service-card surface-card surface-card-hover group relative flex min-h-[225px] flex-col justify-between overflow-hidden rounded-[1.5rem] p-5 lg:p-6"
-          [style.animation-delay]="i * 60 + 'ms'"
+          class="service-card group relative flex min-h-[210px] flex-col justify-between overflow-hidden bg-white p-5 transition-colors duration-200 hover:bg-[#FAF9F7] lg:p-6"
+          [style.animation-delay]="i * 50 + 'ms'"
         >
-          <div
-            class="absolute left-0 top-0 h-[2.5px] w-0 bg-[#2F5143] transition-all duration-500 group-hover:w-full"
-          ></div>
+          <div class="absolute left-0 top-0 h-[2px] w-0 bg-[#C2412D] transition-all duration-300 group-hover:w-full"></div>
 
           <div>
             <div class="flex items-start justify-between">
-              <span
-                class="rounded-md bg-[#F2E2D5]/80 px-2 py-0.5 font-mono text-[10px] font-semibold text-[#7E4829] transition duration-300 group-hover:bg-[#2F5143] group-hover:text-[#FCFBF7]"
-              >
+              <span class="font-mono text-[10.5px] font-bold text-[#C2412D]">
                 {{ service.number }}
               </span>
-
-              <span
-                class="flex h-9 w-9 items-center justify-center rounded-xl border font-mono text-xs transition-all duration-300"
-                [class]="i % 2 === 0 ? 'border-[#BED0C5] bg-[#DDE8E1] text-[#244034]' : 'border-[#DFC6B1] bg-[#F2E2D5] text-[#7E4829]'"
-              >
+              <span class="font-mono text-xs text-[#6B6964] transition-colors group-hover:text-[#171717]">
                 {{ service.icon }}
               </span>
             </div>
 
-            <div class="mt-4">
-              <h3
-                class="font-display text-lg font-semibold leading-snug tracking-[-0.025em] text-[#1C1917]"
-              >
-                {{ service.title }}
-              </h3>
+            <h3 class="mt-4 font-display text-lg font-bold leading-snug tracking-[-0.02em] text-[#171717]">
+              {{ service.title }}
+            </h3>
 
-              <p class="mt-2 text-[12.5px] leading-5 text-[#504941]">
-                {{ service.description }}
-              </p>
-            </div>
+            <p class="mt-2 text-[12.5px] leading-5 text-[#52504C]">
+              {{ service.description }}
+            </p>
           </div>
 
-          <!-- Tags & indicator -->
           <div class="mt-5 flex items-end justify-between gap-3">
-            <div class="flex flex-wrap gap-1.5">
+            <div class="flex flex-wrap gap-1">
               @for (tag of service.tags; track tag) {
-                <span
-                  class="rounded-full border border-[#1C1917]/[0.08] bg-[#F5EFE5] px-2.5 py-0.5 font-mono text-[9px] font-medium text-[#3A3530] transition duration-300 group-hover:border-[#2F5143]/25"
-                >
+                <span class="border border-[#171717]/15 bg-[#F6F5F3] px-2 py-0.5 font-mono text-[9px] font-medium text-[#171717]">
                   {{ tag }}
                 </span>
               }
             </div>
-
-            <span
-              class="shrink-0 text-sm text-[#A59C90] transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#9A5B36]"
-            >
+            <span class="shrink-0 text-sm text-[#9E9B95] transition-transform duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-[#C2412D]">
               ↗
             </span>
           </div>
