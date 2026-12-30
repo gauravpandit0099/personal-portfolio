@@ -1,30 +1,30 @@
 <!-- Projects section -->
 <section
   id="projects"
-  class="relative overflow-hidden px-5 py-10 sm:px-6 lg:px-10 lg:py-14"
+  class="relative overflow-hidden px-5 py-7 sm:px-6 lg:px-10 lg:py-9"
 >
   <div class="mx-auto max-w-7xl">
     <!-- Header -->
-    <div class="mb-7 flex flex-col justify-between gap-4 lg:flex-row lg:items-end">
+    <div class="mb-5 flex flex-col justify-between gap-3 lg:flex-row lg:items-end">
       <div>
-        <div class="mb-2.5 flex items-center gap-3">
-          <span class="h-[1.5px] w-8 bg-[#9A5B36]"></span>
+        <div class="mb-1.5 flex items-center gap-3">
+          <span class="h-[1.5px] w-7 bg-[#9A5B36]"></span>
           <span class="font-mono text-[10px] font-medium uppercase tracking-[0.26em] text-[#9A5B36]">
             04 / Projects
           </span>
         </div>
 
         <h2
-          class="font-display text-4xl font-semibold leading-[1] tracking-[-0.04em] text-[#1C1917] md:text-5xl"
+          class="font-display text-3xl font-semibold leading-[1] tracking-[-0.04em] text-[#1C1917] md:text-[42px]"
         >
           Selected
           <span class="editorial-accent text-[1.1em]">work</span><span class="text-[#9A5B36]">.</span>
         </h2>
       </div>
 
-      <p class="max-w-md text-sm leading-6 text-[#504941]">
-        A selection of enterprise platforms, agile workflow tools, configurable systems and mobile
-        applications built around real-world problems.
+      <p class="max-w-md text-[13px] leading-5 text-[#504941]">
+        Enterprise platforms, agile workflow tools, configurable systems and mobile applications
+        built around real-world problems.
       </p>
     </div>
 
@@ -40,294 +40,83 @@
       >
         @for (project of projects; track project.number) {
           <article
-            class="project-card surface-card surface-card-hover group relative flex w-[calc((100%-2rem)/3)] min-w-[calc((100%-2rem)/3)] flex-col rounded-[1.5rem] p-5 hover:-translate-y-1"
+            class="project-card surface-card surface-card-hover group relative flex w-[calc((100%-2rem)/3)] min-w-[calc((100%-2rem)/3)] flex-col overflow-hidden rounded-[1.35rem] hover:-translate-y-1"
           >
-            <!-- Soft architectural UI miniature -->
-            <div
-              class="relative h-44 overflow-hidden rounded-xl border border-[#1C1917]/[0.08] bg-[#E8E0D2]"
-            >
-              <!-- Jira-inspired Kanban board miniature -->
-              @if (project.visual === 'jira') {
-                <div class="absolute inset-3.5 rounded-lg border border-[#1C1917]/[0.09] bg-[#FCFBF7] shadow-[0_8px_22px_-14px_rgba(44,34,26,0.2)]">
-                  <div
-                    class="flex h-6 items-center justify-between rounded-t-[7px] bg-[#243E34] px-3"
-                  >
-                    <span class="font-mono text-[7px] font-medium text-[#FCFBF7]/90">Sprint Board</span>
-                    <span class="flex items-center gap-1">
-                      <span class="h-1.5 w-1.5 rounded-full bg-[#E5B896]"></span>
-                      <span class="h-1 w-6 rounded-full bg-white/30"></span>
-                    </span>
-                  </div>
-
-                  <div class="grid h-[calc(100%-1.5rem)] grid-cols-3 gap-1.5 p-2">
-                    <!-- Column 1: To Do -->
-                    <div class="rounded bg-[#F3EDE3] p-1.5">
-                      <span class="mb-1.5 block font-mono text-[6px] font-semibold uppercase text-[#6F665C]">To Do</span>
-                      <div class="space-y-1.5">
-                        <div class="rounded border border-[#1C1917]/[0.07] bg-[#FCFBF7] p-1">
-                          <span class="block h-1 w-3/4 rounded bg-[#C9BFAF]"></span>
-                          <span class="mt-1 block h-1 w-1/3 rounded bg-[#9A5B36]/55"></span>
-                        </div>
-                        <div class="rounded border border-[#1C1917]/[0.07] bg-[#FCFBF7] p-1">
-                          <span class="block h-1 w-full rounded bg-[#D8CFC3]"></span>
-                        </div>
-                      </div>
-                    </div>
-
-                    <!-- Column 2: Active -->
-                    <div class="rounded bg-[#F2E2D5]/75 p-1.5">
-                      <span class="mb-1.5 block font-mono text-[6px] font-semibold uppercase text-[#7E4829]">Active</span>
-                      <div class="space-y-1.5">
-                        <div class="rounded border border-[#9A5B36]/25 bg-[#FCFBF7] p-1">
-                          <span class="block h-1 w-4/5 rounded bg-[#9A5B36]/45"></span>
-                          <span class="mt-1 block h-1 w-1/2 rounded bg-[#C9BFAF]"></span>
-                        </div>
-                        <div class="rounded border border-[#9A5B36]/20 bg-[#FCFBF7] p-1">
-                          <span class="block h-1 w-2/3 rounded bg-[#D8CFC3]"></span>
-                        </div>
-                      </div>
-                    </div>
-
-                    <!-- Column 3: Done -->
-                    <div class="rounded bg-[#DDE8E1]/80 p-1.5">
-                      <span class="mb-1.5 block font-mono text-[6px] font-semibold uppercase text-[#244034]">Done</span>
-                      <div class="space-y-1.5">
-                        <div class="rounded border border-[#2F5143]/20 bg-[#FCFBF7] p-1">
-                          <span class="block h-1 w-3/4 rounded bg-[#2F5143]/40"></span>
-                          <span class="mt-1 block h-1 w-1/4 rounded bg-[#2F5143]/65"></span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              }
-
-              @if (project.visual === 'qms') {
-                <div class="absolute inset-3.5 rounded-lg border border-[#1C1917]/[0.09] bg-[#FCFBF7] shadow-[0_8px_22px_-14px_rgba(44,34,26,0.2)]">
-                  <div
-                    class="flex h-6 items-center justify-between rounded-t-[7px] border-b border-[#1C1917]/[0.06] bg-[#243E34] px-3"
-                  >
-                    <span class="font-mono text-[7px] font-medium text-[#FCFBF7]/90">QMS</span>
-                    <span class="h-1.5 w-7 rounded-full bg-white/25"></span>
-                  </div>
-
-                  <div class="grid h-[calc(100%-1.5rem)] grid-cols-[40px_1fr]">
-                    <div class="border-r border-[#1C1917]/[0.06] bg-[#F3EDE3] p-2">
-                      <div class="mb-2.5 h-3.5 w-3.5 rounded bg-[#9A5B36]/35"></div>
-                      <div class="space-y-1.5">
-                        <span class="block h-1 rounded bg-[#C9BFAF]"></span>
-                        <span class="block h-1 rounded bg-[#DDD5C7]"></span>
-                        <span class="block h-1 rounded bg-[#DDD5C7]"></span>
-                        <span class="block h-1 rounded bg-[#DDD5C7]"></span>
-                      </div>
-                    </div>
-
-                    <div class="p-2.5">
-                      <span class="mb-2.5 block h-1.5 w-14 rounded bg-[#C9BFAF]"></span>
-
-                      <div class="grid grid-cols-3 gap-1.5">
-                        <span class="h-9 rounded border border-[#2F5143]/15 bg-[#DDE8E1]/65"></span>
-                        <span class="h-9 rounded border border-[#9A5B36]/20 bg-[#F2E2D5]/75"></span>
-                        <span class="h-9 rounded border border-[#1C1917]/[0.06] bg-[#F3EDE3]"></span>
-                      </div>
-
-                      <div class="mt-2.5 space-y-1.5">
-                        <span class="block h-1 rounded bg-[#DDD5C7]"></span>
-                        <span class="block h-1 w-3/4 rounded bg-[#E7E0D4]"></span>
-                        <span class="block h-1 w-1/2 rounded bg-[#E7E0D4]"></span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              }
-
-              @if (project.visual === 'lowcode') {
-                <div class="absolute inset-3.5 rounded-lg border border-[#1C1917]/[0.09] bg-[#FCFBF7] shadow-[0_8px_22px_-14px_rgba(44,34,26,0.2)]">
-                  <div class="flex h-6 items-center rounded-t-[7px] border-b border-[#1C1917]/[0.06] bg-[#F3EDE3] px-3">
-                    <span class="font-mono text-[7px] font-medium text-[#504941]">Form Builder</span>
-                  </div>
-
-                  <div class="grid grid-cols-[42px_1fr] gap-2 p-2.5">
-                    <div class="space-y-1.5">
-                      <span class="block h-3.5 rounded bg-[#2F5143]/25"></span>
-                      <span class="block h-1 rounded bg-[#C9BFAF]"></span>
-                      <span class="block h-1 rounded bg-[#DDD5C7]"></span>
-                      <span class="block h-1 rounded bg-[#DDD5C7]"></span>
-                    </div>
-
-                    <div class="grid grid-cols-2 gap-2">
-                      <span class="h-[82px] rounded-md border border-[#2F5143]/20 bg-[#DDE8E1]/60"></span>
-                      <span class="h-[82px] rounded-md border border-[#9A5B36]/25 bg-[#F2E2D5]/70"></span>
-                    </div>
-                  </div>
-                </div>
-              }
-
-              @if (project.visual === 'logistics') {
-                <div class="absolute inset-3.5 rounded-lg border border-[#1C1917]/[0.09] bg-[#FCFBF7] p-2.5 shadow-[0_8px_22px_-14px_rgba(44,34,26,0.2)]">
-                  <div class="mb-2 flex items-center justify-between">
-                    <span class="font-mono text-[7px] font-medium text-[#504941]">Transport</span>
-                    <span class="h-1.5 w-6 rounded-full bg-[#2F5143]/30"></span>
-                  </div>
-
-                  <div
-                    class="relative h-[88px] overflow-hidden rounded-md border border-[#1C1917]/[0.07] bg-[#F3EDE3]"
-                  >
-                    <div
-                      class="absolute inset-0 opacity-65 [background-image:linear-gradient(30deg,transparent_48%,rgba(28,25,23,.06)_49%,transparent_50%)] [background-size:26px_26px]"
-                    ></div>
-
-                    <div
-                      class="absolute left-[18%] top-[56%] h-[2px] w-[64%] rotate-[-14deg] bg-gradient-to-r from-[#9A5B36] via-[#B37D4C] to-[#2F5143]"
-                    ></div>
-
-                    <span
-                      class="absolute left-[16%] top-[61%] h-2.5 w-2.5 rounded-full border-2 border-[#FCFBF7] bg-[#9A5B36] shadow-sm"
-                    ></span>
-                    <span
-                      class="absolute left-[48%] top-[47%] h-2.5 w-2.5 rounded-full border-2 border-[#FCFBF7] bg-[#2F5143] shadow-sm"
-                    ></span>
-                    <span
-                      class="absolute right-[16%] top-[33%] h-2.5 w-2.5 rounded-full border-2 border-[#FCFBF7] bg-[#9A5B36] shadow-sm"
-                    ></span>
-                  </div>
-                </div>
-              }
-
-              @if (project.visual === 'reminder') {
-                <div class="flex h-full items-center justify-center">
-                  <div
-                    class="relative h-36 w-26 rounded-[1.2rem] border border-[#1C1917]/[0.12] bg-[#FCFBF7] p-3.5 shadow-[0_14px_28px_-14px_rgba(31,54,45,0.28)] transition duration-500 group-hover:-translate-y-1"
-                  >
-                    <span
-                      class="absolute left-1/2 top-2 h-1 w-6 -translate-x-1/2 rounded-full bg-[#D8CFC3]"
-                    ></span>
-
-                    <div class="mt-2 flex items-center justify-between">
-                      <span class="font-mono text-[7px] font-medium text-[#2F5143]">Tasks</span>
-                      <span class="text-xs font-semibold text-[#9A5B36]">+</span>
-                    </div>
-
-                    <div class="mt-3 space-y-1.5">
-                      <div class="flex items-center gap-1.5 rounded border border-[#2F5143]/15 bg-[#DDE8E1]/65 p-1.5">
-                        <span class="h-1.5 w-1.5 rounded-full bg-[#2F5143]"></span>
-                        <span class="h-1 w-9 rounded bg-[#2F5143]/30"></span>
-                      </div>
-
-                      <div class="flex items-center gap-1.5 rounded border border-[#1C1917]/[0.06] bg-[#F3EDE3] p-1.5">
-                        <span class="h-1.5 w-1.5 rounded-full border border-[#9A5B36]"></span>
-                        <span class="h-1 w-8 rounded bg-[#C9BFAF]"></span>
-                      </div>
-
-                      <div class="flex items-center gap-1.5 rounded border border-[#1C1917]/[0.06] bg-[#F3EDE3] p-1.5">
-                        <span class="h-1.5 w-1.5 rounded-full border border-[#9A5B36]"></span>
-                        <span class="h-1 w-7 rounded bg-[#C9BFAF]"></span>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              }
-
-              @if (project.visual === 'portfolio') {
-                <div class="flex h-full items-center justify-center p-3.5">
-                  <div
-                    class="relative h-full w-full overflow-hidden rounded-lg border border-[#1C1917]/[0.09] bg-[#FCFBF7] shadow-[0_8px_22px_-14px_rgba(44,34,26,0.2)]"
-                  >
-                    <div
-                      class="flex h-6 items-center justify-between border-b border-[#1C1917]/[0.06] bg-[#243E34] px-3"
-                    >
-                      <span class="font-mono text-[7px] font-medium text-[#FCFBF7]/90">Portfolio</span>
-                      <span class="flex gap-1">
-                        <span class="h-1.5 w-1.5 rounded-full bg-[#D9A782]"></span>
-                        <span class="h-1.5 w-1.5 rounded-full bg-[#8EB29E]"></span>
-                      </span>
-                    </div>
-
-                    <div class="grid h-[calc(100%-1.5rem)] grid-cols-[56px_1fr]">
-                      <div class="border-r border-[#1C1917]/[0.06] bg-[#F3EDE3] p-2">
-                        <div class="mb-2.5 h-3 w-3 rounded bg-[#9A5B36]/35"></div>
-                        <div class="space-y-1.5">
-                          <span class="block h-1 rounded bg-[#C9BFAF]"></span>
-                          <span class="block h-1 rounded bg-[#DDD5C7]"></span>
-                          <span class="block h-1 rounded bg-[#DDD5C7]"></span>
-                        </div>
-                      </div>
-
-                      <div class="relative overflow-hidden p-3">
-                        <div
-                          class="absolute right-3 top-2 h-10 w-10 rounded-full bg-[#D2A37E]/40 blur-lg"
-                        ></div>
-
-                        <span class="block h-2 w-18 rounded bg-[#1C1917]/20"></span>
-                        <span class="mt-1.5 block h-1.5 w-28 rounded bg-[#D8CFC3]"></span>
-
-                        <div class="mt-4 flex gap-2">
-                          <span class="h-11 flex-1 rounded border border-[#2F5143]/15 bg-[#DDE8E1]/65"></span>
-                          <span class="h-11 flex-1 rounded border border-[#9A5B36]/20 bg-[#F2E2D5]/75"></span>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              }
+            <!-- Bespoke editorial cover image -->
+            <div class="relative aspect-[16/9] w-full overflow-hidden border-b border-[#1C1917]/[0.07] bg-[#E8E0D2]">
+              <img
+                [src]="project.cover"
+                [alt]="project.title + ' preview'"
+                loading="lazy"
+                class="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+              />
 
               <span
-                class="absolute bottom-2 left-3 font-mono text-[8px] font-semibold uppercase tracking-[0.2em] text-[#504941]"
+                class="absolute left-3 top-3 rounded-full border border-[#1C1917]/[0.08] bg-[#FCFBF7]/90 px-2.5 py-0.5 font-mono text-[8.5px] font-semibold uppercase tracking-[0.16em] text-[#2E2925] backdrop-blur-sm"
               >
-                {{ project.shortTitle }}
+                {{ project.number }}
               </span>
+
+              @if (project.inProgress) {
+                <span
+                  class="absolute right-3 top-3 inline-flex items-center gap-1.5 rounded-full border border-[#9A5B36]/25 bg-[#FCFBF7]/95 px-2.5 py-0.5 font-mono text-[8.5px] font-semibold uppercase tracking-[0.12em] text-[#7E4829] backdrop-blur-sm"
+                >
+                  <span class="h-1.5 w-1.5 animate-pulse rounded-full bg-[#9A5B36]"></span>
+                  {{ project.year }}
+                </span>
+              }
             </div>
 
-            <!-- Card details -->
-            <div class="mt-4 flex flex-1 flex-col">
+            <!-- Compact card body -->
+            <div class="flex flex-1 flex-col p-4">
               <div class="flex items-center justify-between gap-2">
                 <span class="font-mono text-[9px] font-semibold uppercase tracking-[0.18em] text-[#9A5B36]">
                   {{ project.category }}
                 </span>
 
-                @if (project.inProgress) {
-                  <span
-                    class="inline-flex items-center gap-1.5 rounded-full border border-[#9A5B36]/25 bg-[#F2E2D5] px-2 py-0.5 font-mono text-[9px] font-semibold text-[#7E4829]"
-                  >
-                    <span class="h-1.5 w-1.5 animate-pulse rounded-full bg-[#9A5B36]"></span>
-                    {{ project.year }}
-                  </span>
-                } @else if (project.year) {
-                  <span class="rounded-full bg-[#DDE8E1] px-2 py-0.5 font-mono text-[9px] font-medium text-[#244034]">
+                @if (project.year && !project.inProgress) {
+                  <span class="rounded-full bg-[#DDE8E1] px-2 py-0.5 font-mono text-[8.5px] font-medium text-[#244034]">
                     {{ project.year }}
                   </span>
                 }
               </div>
 
               <h3
-                class="mt-1.5 font-display text-lg font-semibold leading-snug tracking-[-0.025em] text-[#1C1917] md:text-[20px]"
+                class="mt-1 font-display text-[17.5px] font-semibold leading-snug tracking-[-0.02em] text-[#1C1917]"
               >
                 {{ project.title }}
               </h3>
 
-              <p class="mt-2 text-[12.5px] leading-5 text-[#504941]">
+              <p class="mt-1.5 line-clamp-2 text-[12px] leading-[1.45] text-[#504941]">
                 {{ project.description }}
               </p>
 
-              <!-- Technologies -->
-              <div class="mb-4 mt-4 flex flex-wrap gap-1.5">
-                @for (technology of project.technologies; track technology.name) {
+              <!-- Technologies (single compact row wrap) -->
+              <div class="mb-3 mt-3 flex flex-wrap gap-1">
+                @for (technology of project.technologies.slice(0, 4); track technology.name) {
                   <span
-                    class="inline-flex items-center gap-1.5 rounded-full border border-[#1C1917]/[0.08] bg-[#F5EFE5] px-2.5 py-0.5 font-mono text-[9px] font-medium text-[#3A3530]"
+                    class="inline-flex items-center gap-1 rounded-full border border-[#1C1917]/[0.08] bg-[#F5EFE5] px-2 py-0.5 font-mono text-[8.5px] font-medium text-[#3A3530]"
                   >
                     <span class="h-1 w-1 rounded-full" [class]="technology.dot"></span>
                     {{ technology.name }}
                   </span>
                 }
+                @if (project.technologies.length > 4) {
+                  <span
+                    class="inline-flex items-center rounded-full border border-[#1C1917]/[0.08] bg-[#EDE6DA] px-2 py-0.5 font-mono text-[8.5px] font-medium text-[#6F665C]"
+                  >
+                    +{{ project.technologies.length - 4 }}
+                  </span>
+                }
               </div>
 
-              <!-- Footer link -->
-              <div class="mt-auto flex items-center justify-between border-t border-[#1C1917]/[0.08] pt-3.5">
+              <!-- Footer action -->
+              <div class="mt-auto flex items-center justify-between border-t border-[#1C1917]/[0.07] pt-3">
                 <button
                   type="button"
                   data-cursor="button"
                   (click)="openProject(project)"
-                  class="inline-flex items-center gap-1.5 rounded-full bg-[#2F5143] px-3.5 py-1.5 text-[11px] font-medium text-[#FCFBF7] transition hover:bg-[#9A5B36]"
+                  class="inline-flex items-center gap-1.5 rounded-full bg-[#2F5143] px-3.5 py-1.5 text-[10.5px] font-medium text-[#FCFBF7] transition hover:bg-[#9A5B36]"
                 >
                   View Details
                   <span>→</span>
@@ -339,7 +128,7 @@
                     target="_blank"
                     rel="noreferrer"
                     data-cursor="button"
-                    class="flex items-center gap-1 font-mono text-[10px] font-medium uppercase tracking-[0.14em] text-[#2F5143] transition hover:text-[#9A5B36]"
+                    class="flex items-center gap-1 font-mono text-[9.5px] font-medium uppercase tracking-[0.14em] text-[#2F5143] transition hover:text-[#9A5B36]"
                   >
                     Live
                     <span>↗</span>
@@ -353,7 +142,7 @@
     </div>
 
     <!-- Slider controls -->
-    <div class="mt-5 flex flex-wrap items-center justify-between gap-3">
+    <div class="mt-4 flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-3">
         <div class="flex items-center gap-1.5">
           @for (dot of slideDots(); track dot) {
@@ -413,7 +202,7 @@
       (click)="$event.stopPropagation()"
     >
       <!-- Forest Sage top bar -->
-      <div class="flex items-center justify-between bg-[#243E34] px-6 py-4 text-[#FCFBF7] sm:px-8">
+      <div class="flex items-center justify-between bg-[#243E34] px-6 py-3.5 text-[#FCFBF7] sm:px-8">
         <div class="flex items-center gap-3">
           <span class="font-mono text-xs font-medium text-[#E5B896]">
             {{ current.number }}
@@ -435,10 +224,10 @@
         </button>
       </div>
 
-      <div class="max-h-[calc(90vh-4rem)] overflow-y-auto p-6 sm:p-8 lg:p-10">
+      <div class="max-h-[calc(90vh-3.75rem)] overflow-y-auto p-6 sm:p-8">
         <div class="flex flex-wrap items-center gap-3">
           <h3
-            class="font-display text-3xl font-semibold leading-tight tracking-[-0.035em] text-[#1C1917] md:text-4xl"
+            class="font-display text-2xl font-semibold leading-tight tracking-[-0.035em] text-[#1C1917] md:text-3xl"
           >
             {{ current.title }}
           </h3>
@@ -454,38 +243,40 @@
         </div>
 
         @if (current.year && !current.inProgress) {
-          <p class="mt-1.5 font-mono text-[10px] uppercase tracking-[0.2em] text-[#6F665C]">
+          <p class="mt-1 font-mono text-[10px] uppercase tracking-[0.2em] text-[#6F665C]">
             {{ current.year }}
           </p>
         }
 
-        <!-- Overview -->
-        <div class="mt-7 grid gap-4 border-t border-[#1C1917]/[0.08] pt-6 lg:grid-cols-[160px_1fr]">
-          <div>
-            <span class="font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-[#9A5B36]">
-              01 / Overview
+        <!-- Concise Overview -->
+        <p class="mt-3 max-w-3xl text-[14px] leading-6 text-[#504941]">
+          {{ current.overview }}
+        </p>
+
+        <!-- Key Features Grid (centerpiece instead of image) -->
+        <div class="mt-6 border-t border-[#1C1917]/[0.08] pt-5">
+          <div class="mb-4 flex items-center justify-between">
+            <span class="font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-[#9A5B36]">
+              01 / Key Features & Implementation
+            </span>
+            <span class="font-mono text-[9.5px] uppercase tracking-[0.16em] text-[#6F665C]">
+              {{ current.features.length }} Highlights
             </span>
           </div>
 
-          <p class="text-[14.5px] leading-7 text-[#504941]">
-            {{ current.overview }}
-          </p>
-        </div>
-
-        <!-- Features -->
-        <div class="mt-7 border-t border-[#1C1917]/[0.08] pt-6">
-          <span class="font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-[#9A5B36]">
-            02 / Work & Features
-          </span>
-
-          <div class="mt-5 grid gap-x-8 gap-y-3.5 md:grid-cols-2">
+          <div class="grid gap-3 md:grid-cols-2">
             @for (feature of current.features; track feature; let i = $index) {
-              <div class="flex gap-3">
-                <span class="font-mono text-[10px] font-semibold text-[#2F5143]">
+              <div
+                class="flex items-start gap-3 rounded-xl border border-[#1C1917]/[0.08] bg-[#F5EFE5]/75 p-3.5 transition-colors duration-200 hover:border-[#2F5143]/25 hover:bg-[#DDE8E1]/45"
+              >
+                <span
+                  class="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg font-mono text-[10px] font-semibold"
+                  [class]="i % 2 === 0 ? 'bg-[#DDE8E1] text-[#244034]' : 'bg-[#F2E2D5] text-[#7E4829]'"
+                >
                   {{ (i + 1).toString().padStart(2, '0') }}
                 </span>
 
-                <p class="text-[13px] leading-6 text-[#504941]">
+                <p class="text-[13px] leading-5 text-[#2E2925]">
                   {{ feature }}
                 </p>
               </div>
@@ -494,15 +285,15 @@
         </div>
 
         <!-- Technologies -->
-        <div class="mt-7 border-t border-[#1C1917]/[0.08] pt-6">
-          <span class="font-mono text-[10px] font-semibold uppercase tracking-[0.2em] text-[#9A5B36]">
-            03 / Technologies
+        <div class="mt-6 border-t border-[#1C1917]/[0.08] pt-5">
+          <span class="font-mono text-[10px] font-semibold uppercase tracking-[0.22em] text-[#9A5B36]">
+            02 / Technologies
           </span>
 
-          <div class="mt-4 flex flex-wrap gap-2">
+          <div class="mt-3 flex flex-wrap gap-2">
             @for (technology of current.technologies; track technology.name) {
               <span
-                class="inline-flex items-center gap-2 rounded-full border border-[#1C1917]/[0.09] bg-[#F5EFE5] px-3.5 py-1.5 font-mono text-[10px] font-medium text-[#2E2925]"
+                class="inline-flex items-center gap-2 rounded-full border border-[#1C1917]/[0.09] bg-[#F5EFE5] px-3 py-1 font-mono text-[10px] font-medium text-[#2E2925]"
               >
                 <span class="h-1.5 w-1.5 rounded-full" [class]="technology.dot"></span>
                 {{ technology.name }}
@@ -513,7 +304,7 @@
 
         <!-- Footer -->
         <div
-          class="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-[#1C1917]/[0.08] pt-5"
+          class="mt-7 flex flex-wrap items-center justify-between gap-3 border-t border-[#1C1917]/[0.08] pt-4"
         >
           <span class="font-mono text-[10px] uppercase tracking-[0.2em] text-[#6F665C]">
             {{ current.shortTitle }} / {{ current.number }}

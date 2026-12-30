@@ -31,6 +31,11 @@ html {
   background-color: #EDE6DA;
 }
 
+/* Prevent anchored sections from tucking behind the fixed floating navbar */
+section[id] {
+  scroll-margin-top: 68px;
+}
+
 body {
   margin: 0;
   background-color: #EDE6DA;

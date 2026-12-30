@@ -49,6 +49,7 @@ export class Projects implements OnInit, OnDestroy {
         { name: 'Kanban', dot: 'bg-[#7E4829]' },
       ],
       visual: 'jira',
+      cover: 'projects/agile-board.svg',
     },
     {
       number: '02',
@@ -79,6 +80,7 @@ export class Projects implements OnInit, OnDestroy {
         { name: 'Excel', dot: 'bg-[#6F665C]' },
       ],
       visual: 'qms',
+      cover: 'projects/qms.svg',
     },
     {
       number: '03',
@@ -109,6 +111,7 @@ export class Projects implements OnInit, OnDestroy {
         { name: 'Postman', dot: 'bg-[#6F665C]' },
       ],
       visual: 'lowcode',
+      cover: 'projects/lowcode.svg',
     },
     {
       number: '04',
@@ -137,6 +140,7 @@ export class Projects implements OnInit, OnDestroy {
         { name: 'PDF', dot: 'bg-[#B37D4C]' },
       ],
       visual: 'logistics',
+      cover: 'projects/logistics.svg',
     },
     {
       number: '05',
@@ -165,6 +169,7 @@ export class Projects implements OnInit, OnDestroy {
         { name: 'Mobile UI', dot: 'bg-[#504941]' },
       ],
       visual: 'reminder',
+      cover: 'projects/reminder.svg',
     },
     {
       number: '06',
@@ -194,6 +199,7 @@ export class Projects implements OnInit, OnDestroy {
         { name: 'CSS', dot: 'bg-[#7E4829]' },
       ],
       visual: 'portfolio',
+      cover: 'projects/portfolio.svg',
       liveUrl: '',
     },
   ];

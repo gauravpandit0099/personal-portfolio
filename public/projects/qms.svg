@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#E5DED1"/>
+      <stop offset="0.5" stop-color="#EFE9DE"/>
+      <stop offset="1" stop-color="#D8E1DA"/>
+    </linearGradient>
+    <linearGradient id="area" x1="320" y1="165" x2="320" y2="255" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2F5143" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#2F5143" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="30" y="20" width="580" height="330" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#1F362D" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg)"/>
+  <circle cx="540" cy="60" r="140" fill="#C99B78" fill-opacity="0.22"/>
+  <circle cx="80" cy="300" r="130" fill="#2F5143" fill-opacity="0.14"/>
+  <!-- Main Dashboard -->
+  <g filter="url(#shadow)">
+    <rect x="64" y="42" width="512" height="276" rx="18" fill="#FCFBF7" stroke="#1C1917" stroke-opacity="0.08"/>
+    <!-- Left Forest Sage Sidebar -->
+    <path d="M64 60C64 50.059 72.059 42 82 42H172V318H82C72.059 318 64 309.941 64 300V60Z" fill="#243E34"/>
+    <rect x="82" y="64" width="26" height="26" rx="8" fill="#E5B896"/>
+    <text x="90" y="81" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#1F362D">Q</text>
+    <rect x="116" y="70" width="38" height="6" rx="3" fill="#FCFBF7" fill-opacity="0.85"/>
+    <rect x="116" y="80" width="26" height="4" rx="2" fill="#FCFBF7" fill-opacity="0.35"/>
+    <!-- Sidebar menu items -->
+    <rect x="80" y="116" width="76" height="26" rx="8" fill="#FCFBF7" fill-opacity="0.14"/>
+    <circle cx="94" cy="129" r="3.5" fill="#E5B896"/>
+    <rect x="105" y="126" width="38" height="5.5" rx="2.75" fill="#FCFBF7" fill-opacity="0.9"/>
+    <rect x="88" y="158" width="50" height="5" rx="2.5" fill="#FCFBF7" fill-opacity="0.32"/>
+    <rect x="88" y="180" width="44" height="5" rx="2.5" fill="#FCFBF7" fill-opacity="0.32"/>
+    <rect x="88" y="202" width="54" height="5" rx="2.5" fill="#FCFBF7" fill-opacity="0.32"/>
+    <rect x="88" y="224" width="40" height="5" rx="2.5" fill="#FCFBF7" fill-opacity="0.32"/>
+    <!-- Header bar -->
+    <text x="196" y="72" font-family="sans-serif" font-size="13" font-weight="700" fill="#1C1917">Quality &amp; Compliance</text>
+    <rect x="468" y="55" width="84" height="22" rx="11" fill="#DDE8E1"/>
+    <text x="484" y="70" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#244034">AUDIT READY</text>
+    <!-- 3 KPI cards -->
+    <rect x="196" y="92" width="112" height="56" rx="11" fill="#F4EFE6" stroke="#1C1917" stroke-opacity="0.06"/>
+    <text x="210" y="111" font-family="ui-monospace, monospace" font-size="7.5" font-weight="600" fill="#6F665C">APPROVED</text>
+    <text x="210" y="136" font-family="sans-serif" font-size="20" font-weight="700" fill="#2F5143">98.4%</text>
+    <rect x="319" y="92" width="112" height="56" rx="11" fill="#F4E6D9" stroke="#9A5B36" stroke-opacity="0.18"/>
+    <text x="333" y="111" font-family="ui-monospace, monospace" font-size="7.5" font-weight="600" fill="#7E4829">OPEN CAPA</text>
+    <text x="333" y="136" font-family="sans-serif" font-size="20" font-weight="700" fill="#9A5B36">12</text>
+    <rect x="442" y="92" width="112" height="56" rx="11" fill="#DFE9E2" stroke="#2F5143" stroke-opacity="0.18"/>
+    <text x="456" y="111" font-family="ui-monospace, monospace" font-size="7.5" font-weight="600" fill="#244034">DOCUMENTS</text>
+    <text x="456" y="136" font-family="sans-serif" font-size="20" font-weight="700" fill="#1C1917">1,248</text>
+    <!-- Area chart card -->
+    <rect x="196" y="162" width="235" height="136" rx="12" fill="#F7F3EC" stroke="#1C1917" stroke-opacity="0.06"/>
+    <text x="212" y="184" font-family="ui-monospace, monospace" font-size="8.5" font-weight="700" fill="#504941">APPROVAL VELOCITY</text>
+    <line x1="212" y1="208" x2="415" y2="208" stroke="#1C1917" stroke-opacity="0.06" stroke-dasharray="3 3"/>
+    <line x1="212" y1="234" x2="415" y2="234" stroke="#1C1917" stroke-opacity="0.06" stroke-dasharray="3 3"/>
+    <line x1="212" y1="260" x2="415" y2="260" stroke="#1C1917" stroke-opacity="0.06"/>
+    <path d="M212 248C236 244 252 218 278 220C304 222 322 195 348 196C374 197 390 184 415 178V260H212V248Z" fill="url(#area)"/>
+    <path d="M212 248C236 244 252 218 278 220C304 222 322 195 348 196C374 197 390 184 415 178" stroke="#2F5143" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="348" cy="196" r="4.5" fill="#FCFBF7" stroke="#9A5B36" stroke-width="2.2"/>
+    <!-- Right audit rows -->
+    <rect x="442" y="162" width="112" height="136" rx="12" fill="#F7F3EC" stroke="#1C1917" stroke-opacity="0.06"/>
+    <text x="454" y="184" font-family="ui-monospace, monospace" font-size="8" font-weight="700" fill="#504941">WORKFLOW</text>
+    <rect x="454" y="198" width="88" height="24" rx="6" fill="#FCFBF7"/>
+    <circle cx="465" cy="210" r="4" fill="#2F5143"/>
+    <rect x="475" y="207" width="54" height="5" rx="2.5" fill="#504941" fill-opacity="0.55"/>
+    <rect x="454" y="230" width="88" height="24" rx="6" fill="#FCFBF7"/>
+    <circle cx="465" cy="242" r="4" fill="#2F5143"/>
+    <rect x="475" y="239" width="48" height="5" rx="2.5" fill="#504941" fill-opacity="0.55"/>
+    <rect x="454" y="262" width="88" height="24" rx="6" fill="#F2E2D5"/>
+    <circle cx="465" cy="274" r="4" fill="#9A5B36"/>
+    <rect x="475" y="271" width="56" height="5" rx="2.5" fill="#7E4829" fill-opacity="0.65"/>
+  </g>
+</svg>
