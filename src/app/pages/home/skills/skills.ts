@@ -35,7 +35,7 @@ export class Skills {
         { name: 'Laravel' },
         { name: 'REST APIs' },
         { name: 'Microservices' },
-        { name: 'JWT Authentication' },
+        { name: 'Authentication / Authrization' },
         { name: 'API Integration' }
       ]
     },

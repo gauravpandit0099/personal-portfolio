@@ -22,9 +22,11 @@ export class About {
     { name: 'Angular' },
     { name: 'React.js' },
     { name: 'MySQL' },
+    { name: 'JavaScript' },
     { name: 'TypeScript' },
     { name: 'REST APIs' },
-    { name: 'React Native' }
+    { name: 'React Native' },
+    { name: 'Microservices' },
   ];
 
   /* What I work on */

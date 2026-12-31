@@ -176,7 +176,7 @@ export class Projects implements OnInit, OnDestroy {
       title: 'Personal Developer Portfolio',
       shortTitle: 'PORTFOLIO',
       category: 'Personal Website',
-      year: '2026',
+      year: '2027',
       description:
         'A modern developer portfolio designed to present my experience, technical skills and projects through a responsive and interactive interface.',
       overview:
